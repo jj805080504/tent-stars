@@ -7,6 +7,7 @@ import { getUpcomingDates, projectSkyWindow } from "@/lib/sky";
 import { groundPath, moonPath, projectPoint, starRadius, TENT } from "@/lib/tent-geometry";
 
 export const runtime = "nodejs";
+export const maxDuration = 30;
 
 const SIZE = { width: 1200, height: 630 };
 const CANVAS = "#D9CDB4";

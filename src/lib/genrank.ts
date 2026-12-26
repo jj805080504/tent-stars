@@ -21,14 +21,15 @@ import {
  * 메모리(globalThis)와 Next 데이터 캐시 두 겹이라 서버 인스턴스가 바뀌어도 다시 받지 않는다.
  */
 const RUN_CHECK_SECONDS = 15 * 60;
-const FAILURE_HOLD_MS = 60 * 1000;
-const REQUEST_TIMEOUT_MS = 8_000;
-const TOTAL_BUDGET_MS = 9_000;
-const MAX_RETRY_AFTER_S = 5;
+const FAILURE_HOLD_MS = 30 * 1000;
+const QUOTA_HOLD_MS = 10 * 60 * 1000;
+const REQUEST_TIMEOUT_MS = 15_000;
+const TOTAL_BUDGET_MS = 18_000;
+const MAX_RETRY_AFTER_S = 4;
 
 export const committedSnapshot = snapshotRaw as unknown as GenRankSnapshot;
 
-export type FallbackReason = "missing-key" | "timeout" | "error";
+export type FallbackReason = "missing-key" | "timeout" | "quota" | "error";
 
 export interface LiveGenRank {
   snapshot: GenRankSnapshot;
@@ -64,14 +65,24 @@ async function fetchWithBackoff(path: string, timeoutMs = REQUEST_TIMEOUT_MS, re
   if (!key) throw new Error("missing-key");
   for (let attempt = 0; ; attempt++) {
     const res = await fetch(`${API_BASE}${path}`, {
-      headers: { Authorization: `Bearer ${key}`, Accept: "application/json" },
+      headers: {
+        Authorization: `Bearer ${key}`,
+        Accept: "application/json",
+        "User-Agent": "TentStars-SSR/1.0 (+https://tent-stars.vercel.app)",
+      },
       signal: AbortSignal.timeout(timeoutMs),
       cache: "no-store",
     });
     if (res.ok) return res.json();
     const retryable = res.status === 429 || res.status >= 500;
-    if (!retryable || attempt >= retries) throw new Error(`GenRank HTTP ${res.status}`);
     const after = Number(res.headers.get("retry-after"));
+    // 일일 한도 초과(Retry-After > 30초)는 짧은 재시도로 풀리지 않으므로 대기 없이 즉시 스냅샷으로 전환한다
+    if (res.status === 429 && Number.isFinite(after) && after > 30) {
+      const err = new Error(`GenRank daily quota (retry-after ${after}s)`);
+      err.name = "QuotaError";
+      throw err;
+    }
+    if (!retryable || attempt >= retries) throw new Error(`GenRank HTTP ${res.status}`);
     const wait = Number.isFinite(after) && after > 0 ? after : attempt + 1;
     console.warn(`[genrank] HTTP ${res.status}, ${wait}초 뒤 재시도: ${path.split("?")[0]}`);
     await sleep(Math.min(wait, MAX_RETRY_AFTER_S) * 1000);
@@ -149,6 +160,8 @@ function fallback(reason: FallbackReason): LiveGenRank {
 
 /** 어떤 실패도 화면을 막지 않는다. 실패하면 저장된 스냅샷과 그 이유를 함께 돌려준다. */
 export const getLiveGenRankData = cache(async (): Promise<LiveGenRank> => {
+  // 정적 빌드 단계에서는 API 일일 한도를 아끼기 위해 커밋된 최신 주간 스냅샷을 사용한다
+  if (process.env.NEXT_PHASE === "phase-production-build") return fallback("quota");
   if (!resolveApiKey()) return fallback("missing-key");
   const failed = globalThis.__tentStarsFailure;
   if (failed && failed.until > Date.now()) return fallback(failed.reason);
@@ -162,8 +175,11 @@ export const getLiveGenRankData = cache(async (): Promise<LiveGenRank> => {
       }),
     ]);
   } catch (e) {
-    const reason: FallbackReason = e instanceof Error && e.name === "TimeoutError" ? "timeout" : "error";
-    globalThis.__tentStarsFailure = { until: Date.now() + FAILURE_HOLD_MS, reason };
+    const name = e instanceof Error ? e.name : "";
+    const reason: FallbackReason =
+      name === "TimeoutError" ? "timeout" : name === "QuotaError" ? "quota" : "error";
+    const holdMs = reason === "quota" ? QUOTA_HOLD_MS : FAILURE_HOLD_MS;
+    globalThis.__tentStarsFailure = { until: Date.now() + holdMs, reason };
     console.warn(`[genrank] 스냅샷으로 대체: ${e instanceof Error ? e.message : "unknown"}`);
     return fallback(reason);
   } finally {

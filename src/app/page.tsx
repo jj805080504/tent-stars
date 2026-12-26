@@ -15,6 +15,7 @@ import { formatDateKo, isDateStr } from "@/lib/nights";
 import type { CustomPlace } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
+export const maxDuration = 30;
 
 type Search = Record<string, string | string[] | undefined>;
 interface Props {
