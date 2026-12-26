@@ -1,0 +1,25 @@
+:root {
+  --canvas: #d9cdb4;
+  --canvas-deep: #cbbba0;
+  --paper: #ede5d4;
+  --ink: #23282b;
+  --ink-muted: #4c5254;
+  --seam: #a8977a;
+  --brass: #b08a3e;
+  --brass-ink: #6d5218;
+  --rope-red: #b5392b;
+  /* 작은 붉은 글자용: 종이 위 6:1 */
+  --rope-red-ink: #962c20;
+
+  --serif: var(--font-serif-kr), "Apple SD Gothic Neo", serif;
+  --sans: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+
+  --text-s: 0.8125rem;
+  --text-m: 0.9375rem;
+  --text-l: 1.1875rem;
+  --text-xl: 1.625rem;
+
+  --gutter: 16px;
+  --measure: 40rem;
+  --wide: 70rem;
+}

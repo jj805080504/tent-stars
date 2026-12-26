@@ -1,0 +1,1608 @@
+{
+ "generatedAt": "2026-12-26T21:10:09.816Z",
+ "weekStart": "2026-12-27",
+ "previousWeek": "2026-12-20",
+ "categoryKey": "places-campsites",
+ "totalRanked": 499,
+ "rankingLimit": 80,
+ "sites": {
+  "yeongok-solhyanggi": {
+   "genrankRank": 1,
+   "previousRank": 1,
+   "rankDelta": 0,
+   "genrankScore": 64.3394,
+   "genrankSlug": "연곡해변-솔향기캠핑장",
+   "genrankId": "0d9223b4-fa98-499e-96fa-084ccac0cdbc",
+   "genrankName": "연곡해변 솔향기캠핑장",
+   "answerMentions": 4
+  },
+  "byeonsan-gosapo": {
+   "genrankRank": 2,
+   "previousRank": 2,
+   "rankDelta": 0,
+   "genrankScore": 55.5045,
+   "genrankSlug": "변산반도-고사포-야영장",
+   "genrankId": "e5721bef-5202-429f-83c2-59b072b183e0",
+   "genrankName": "변산반도 고사포 야영장",
+   "answerMentions": 4
+  },
+  "jaraseom-camping": {
+   "genrankRank": 3,
+   "previousRank": 4,
+   "rankDelta": 1,
+   "genrankScore": 48.834,
+   "genrankSlug": "자라섬-캠핑장",
+   "genrankId": "2855726e-2ae8-4566-beef-7b90beec0323",
+   "genrankName": "자라섬 캠핑장",
+   "answerMentions": 3
+  },
+  "mangsang-auto": {
+   "genrankRank": 4,
+   "previousRank": 3,
+   "rankDelta": -1,
+   "genrankScore": 45.4221,
+   "genrankSlug": "망상오토캠핑리조트",
+   "genrankId": "2c282930-ee27-4831-be1f-6f893132e71f",
+   "genrankName": "망상오토캠핑리조트",
+   "answerMentions": 1
+  },
+  "noeul-camping": {
+   "genrankRank": 5,
+   "previousRank": 6,
+   "rankDelta": 1,
+   "genrankScore": 40.2663,
+   "genrankSlug": "노을캠핑장",
+   "genrankId": "395b07c6-a915-4150-bdc9-4e515a2a8470",
+   "genrankName": "노을캠핑장",
+   "answerMentions": 5
+  },
+  "jirisan-somakgol": {
+   "genrankRank": 8,
+   "previousRank": 11,
+   "rankDelta": 3,
+   "genrankScore": 31.0729,
+   "genrankSlug": "지리산-소막골-야영장",
+   "genrankId": "30b832d2-6de0-48a9-b0f5-646b12bb47ca",
+   "genrankName": "지리산 소막골 야영장",
+   "answerMentions": 2
+  },
+  "taean-hakampo": {
+   "genrankRank": 9,
+   "previousRank": 12,
+   "rankDelta": 3,
+   "genrankScore": 30.63,
+   "genrankSlug": "태안해안-학암포-야영장",
+   "genrankId": "c9ae914e-3e25-434d-a4bb-cf3d56a112ea",
+   "genrankName": "태안해안 학암포 야영장",
+   "answerMentions": 4
+  },
+  "yongin-ninehills": {
+   "genrankRank": 10,
+   "previousRank": 7,
+   "rankDelta": -3,
+   "genrankScore": 30.3941,
+   "genrankSlug": "용인-나인힐스-캠핑장",
+   "genrankId": "faf56d62-099d-456d-be2b-9c20cd7035f5",
+   "genrankName": "용인 나인힐스 캠핑장",
+   "answerMentions": 2
+  },
+  "jirisan-dalgung": {
+   "genrankRank": 11,
+   "previousRank": 9,
+   "rankDelta": -2,
+   "genrankScore": 30.3835,
+   "genrankSlug": "지리산-달궁-자동차-야영장",
+   "genrankId": "e549e39f-05d3-4297-af4f-04eca6edddb4",
+   "genrankName": "지리산 달궁 자동차 야영장",
+   "answerMentions": 2
+  },
+  "hantangang-auto": {
+   "genrankRank": 12,
+   "previousRank": 20,
+   "rankDelta": 8,
+   "genrankScore": 30.2161,
+   "genrankSlug": "한탄강관광지-오토캠핑장",
+   "genrankId": "1eb6c1ea-3f2b-4cb1-804e-9920119c37ec",
+   "genrankName": "한탄강관광지 오토캠핑장",
+   "answerMentions": 4
+  },
+  "seorakdong-camp": {
+   "genrankRank": 13,
+   "previousRank": 8,
+   "rankDelta": -5,
+   "genrankScore": 30.0344,
+   "genrankSlug": "설악동야영장",
+   "genrankId": "ae3eec0d-a658-4f16-ba78-a1a3041445b1",
+   "genrankName": "설악동야영장",
+   "answerMentions": 1
+  },
+  "woraksan-datdonjae": {
+   "genrankRank": 14,
+   "previousRank": 17,
+   "rankDelta": 3,
+   "genrankScore": 26.2594,
+   "genrankSlug": "월악산-닷돈재2-특화야영장",
+   "genrankId": "b2dbf73e-564c-48f9-818e-c9f847daa680",
+   "genrankName": "월악산 닷돈재2 특화야영장",
+   "answerMentions": 2
+  },
+  "pocheon-campdaon": {
+   "genrankRank": 15,
+   "previousRank": 5,
+   "rankDelta": -10,
+   "genrankScore": 26.2404,
+   "genrankSlug": "포천-캠프다온",
+   "genrankId": "e1281b33-7890-4809-9a90-5bdff3a51321",
+   "genrankName": "포천 캠프다온",
+   "answerMentions": 1
+  },
+  "nanji-camping": {
+   "genrankRank": 18,
+   "previousRank": 14,
+   "rankDelta": -4,
+   "genrankScore": 21.9675,
+   "genrankSlug": "난지캠핑장",
+   "genrankId": "821338a9-8ef9-4eed-acb4-dc5ab616815e",
+   "genrankName": "난지캠핑장",
+   "answerMentions": 2
+  },
+  "hallyeo-hakdong": {
+   "genrankRank": 19,
+   "previousRank": 16,
+   "rankDelta": -3,
+   "genrankScore": 21.5555,
+   "genrankSlug": "한려해상-학동",
+   "genrankId": "cb92b8c6-9e06-4c74-8bf5-485cf31513e2",
+   "genrankName": "한려해상 학동",
+   "answerMentions": 2
+  },
+  "seongnam-yuldong": {
+   "genrankRank": 20,
+   "previousRank": 108,
+   "rankDelta": 88,
+   "genrankScore": 21.228,
+   "genrankSlug": "성남-율동공원-오토캠핑장",
+   "genrankId": "b144d480-874e-4c63-b1ff-214565141b2e",
+   "genrankName": "성남 율동공원 오토캠핑장",
+   "answerMentions": 3
+  },
+  "deogyusan-deogyudae": {
+   "genrankRank": 21,
+   "previousRank": 46,
+   "rankDelta": 25,
+   "genrankScore": 20.712,
+   "genrankSlug": "덕유산-덕유대-야영장",
+   "genrankId": "3172f4cf-1089-4f51-b079-e6de63a2cf1d",
+   "genrankName": "덕유산 덕유대 야영장",
+   "answerMentions": 3
+  },
+  "odaesan-sogeumgang": {
+   "genrankRank": 22,
+   "previousRank": 26,
+   "rankDelta": 4,
+   "genrankScore": 20.2039,
+   "genrankSlug": "소금강",
+   "genrankId": "67951565-a258-4c69-81af-753b292d279a",
+   "genrankName": "소금강",
+   "answerMentions": 2
+  },
+  "naejangsan-naejangho": {
+   "genrankRank": 28,
+   "previousRank": 38,
+   "rankDelta": 10,
+   "genrankScore": 18.4461,
+   "genrankSlug": "내장산-내장호야영장",
+   "genrankId": "af047fd1-601d-4ec7-9d18-b4e59b3706ec",
+   "genrankName": "내장산 내장호야영장",
+   "answerMentions": 1
+  },
+  "taean-mongsanpo": {
+   "genrankRank": 29,
+   "previousRank": 28,
+   "rankDelta": -1,
+   "genrankScore": 18.1974,
+   "genrankSlug": "태안해안-몽산포-야영장",
+   "genrankId": "d9bd1c01-7cea-42a1-aa31-8014de9eae02",
+   "genrankName": "태안해안 몽산포 야영장",
+   "answerMentions": 4
+  },
+  "gayasan-baegundong": {
+   "genrankRank": 43,
+   "previousRank": 80,
+   "rankDelta": 37,
+   "genrankScore": 15.1994,
+   "genrankSlug": "가야산-백운동-야영장",
+   "genrankId": "31bfb791-7fb6-4812-a672-abc2f90037b0",
+   "genrankName": "가야산 백운동 야영장",
+   "answerMentions": 3
+  },
+  "chiaksan-guryong": {
+   "genrankRank": null,
+   "previousRank": null,
+   "rankDelta": null,
+   "genrankScore": null,
+   "genrankSlug": "구룡야영장-치악산",
+   "genrankId": "5c11372e-e75d-4c6a-9f66-cfaf98312524",
+   "genrankName": "구룡야영장 (치악산)",
+   "answerMentions": 2
+  },
+  "bukhansan-sagimak": {
+   "genrankRank": null,
+   "previousRank": null,
+   "rankDelta": null,
+   "genrankScore": null,
+   "genrankSlug": "북한산-사기막야영장",
+   "genrankId": "8c0fe6ad-4b03-4df3-bcb9-1311f3d44780",
+   "genrankName": "북한산 사기막야영장",
+   "answerMentions": 2
+  },
+  "jungnang-camping": {
+   "genrankRank": 71,
+   "previousRank": 63,
+   "rankDelta": -8,
+   "genrankScore": 10.5402,
+   "genrankSlug": "중랑가족캠핑장",
+   "genrankId": "ecb70f65-8e51-4278-9729-56276ca8b9d5",
+   "genrankName": "중랑가족캠핑장",
+   "answerMentions": 2
+  },
+  "gimpo-hangang": {
+   "genrankRank": null,
+   "previousRank": null,
+   "rankDelta": null,
+   "genrankScore": null,
+   "genrankSlug": "김포한강오토캠핑장",
+   "genrankId": "617c38d9-f3d8-4db2-b756-17d5c8567576",
+   "genrankName": "김포한강오토캠핑장",
+   "answerMentions": 2
+  },
+  "gapyeong-sanbaragi": {
+   "genrankRank": null,
+   "previousRank": null,
+   "rankDelta": null,
+   "genrankScore": null,
+   "genrankSlug": "가평-산바라기-캠핑장",
+   "genrankId": "0327162b-bbd5-4447-a007-6b62e4eab2de",
+   "genrankName": "가평 산바라기 캠핑장",
+   "answerMentions": 2
+  },
+  "damyang-geumseong": {
+   "genrankRank": 50,
+   "previousRank": 145,
+   "rankDelta": 95,
+   "genrankScore": 12.8171,
+   "genrankSlug": "담양-금성산성-캠핑장",
+   "genrankId": "46c275ee-e8f2-4644-8ac2-665b186e43e8",
+   "genrankName": "담양 금성산성 캠핑장",
+   "answerMentions": 2
+  },
+  "shinbulsan-basecamp": {
+   "genrankRank": 26,
+   "previousRank": 24,
+   "rankDelta": -2,
+   "genrankScore": 19.4121,
+   "genrankSlug": "신불산베이스캠프",
+   "genrankId": "d13dcf62-6e3b-4367-bfa8-b150a2181770",
+   "genrankName": "신불산베이스캠프",
+   "answerMentions": 1
+  },
+  "yeongyang-darksky": {
+   "genrankRank": null,
+   "previousRank": null,
+   "rankDelta": null,
+   "genrankScore": null,
+   "genrankSlug": null,
+   "genrankId": null,
+   "genrankName": null,
+   "answerMentions": 0
+  },
+  "jeju-gyorae": {
+   "genrankRank": null,
+   "previousRank": null,
+   "rankDelta": null,
+   "genrankScore": null,
+   "genrankSlug": null,
+   "genrankId": null,
+   "genrankName": null,
+   "answerMentions": 0
+  },
+  "sobaeksan-namcheon": {
+   "genrankRank": null,
+   "previousRank": null,
+   "rankDelta": null,
+   "genrankScore": null,
+   "genrankSlug": null,
+   "genrankId": null,
+   "genrankName": null,
+   "answerMentions": 0
+  },
+  "songnisan-hwayang": {
+   "genrankRank": null,
+   "previousRank": null,
+   "rankDelta": null,
+   "genrankScore": null,
+   "genrankSlug": null,
+   "genrankId": null,
+   "genrankName": null,
+   "answerMentions": 0
+  }
+ },
+ "totals": {
+  "questions": 7,
+  "responses": 42,
+  "models": 6,
+  "star": 4,
+  "lightPollution": 0,
+  "moon": 0,
+  "weather": 3
+ },
+ "brandOnly": {
+  "star": 2,
+  "lightPollution": 0,
+  "moon": 1,
+  "weather": 0
+ },
+ "quotes": [
+  {
+   "modelId": "google/gemini-3.5-flash-lite",
+   "modelName": "Gemini 3.5 Flash-Lite",
+   "questionSlug": "campsites-best-general-2",
+   "questionText": "아이들 놀거리 많은 캠핑장 추천해 줘",
+   "excerpt": "놀거리: 별 보기 체험, 전통놀이, 도자기 핸드페인팅, 목공예 체험 등 감성적이고 유익한 체험 프로그램이 많습니다.",
+   "campsiteSlug": "gapyeong-sanbaragi",
+   "campsiteName": "가평 산바라기 캠핑장",
+   "subjectGenrankSlug": "가평-산바라기-캠핑장",
+   "hasLightPollutionMention": false,
+   "hasMoonMention": false
+  },
+  {
+   "modelId": "serpapi/google-ai-overview",
+   "modelName": "Google AI Overviews",
+   "questionSlug": "campsites-best-general-2",
+   "questionText": "아이들 놀거리 많은 캠핑장 추천해 줘",
+   "excerpt": "가평 산바라기 경기 가평군 조종면 명지산로 83 별 보기, 전통놀이, 도자기·목공예 체험 3만원대~",
+   "campsiteSlug": "gapyeong-sanbaragi",
+   "campsiteName": "가평 산바라기 캠핑장",
+   "subjectGenrankSlug": "가평-산바라기-캠핑장",
+   "hasLightPollutionMention": false,
+   "hasMoonMention": false
+  },
+  {
+   "modelId": "google/gemini-3.5-flash-lite",
+   "modelName": "Gemini 3.5 Flash-Lite",
+   "questionSlug": "campsites-best-general-6",
+   "questionText": "예약하기 힘든 인기 캠핑장 어디야?",
+   "excerpt": "특징: 철쭉과 가을 은하수 명소로 유명하며, 해발고도가 높은 곳에 위치해 탁 트인 마운틴 뷰를 자랑합니다.",
+   "campsiteSlug": null,
+   "campsiteName": null,
+   "subjectGenrankSlug": null,
+   "hasLightPollutionMention": false,
+   "hasMoonMention": false
+  },
+  {
+   "modelId": "serpapi/naver-ai-overview",
+   "modelName": "Naver AI Briefing",
+   "questionSlug": "campsites-best-general-6",
+   "questionText": "예약하기 힘든 인기 캠핑장 어디야?",
+   "excerpt": "'답게 캠핑장'은 조용하고 깨끗하며 별을 보기 좋고, 공용시설 관리가 우수하여 인기가 높습니다.[10]",
+   "campsiteSlug": null,
+   "campsiteName": "답게 캠핑장",
+   "subjectGenrankSlug": "답게-캠핑장",
+   "hasLightPollutionMention": false,
+   "hasMoonMention": false
+  }
+ ],
+ "questions": [
+  {
+   "slug": "travel-parks-best-general-2",
+   "text": "국립공원 야영장 중에 캠핑하기 좋은 곳 어디야?",
+   "weekStart": "2026-12-27",
+   "modelCount": 6,
+   "responseCount": 6,
+   "mentions": {
+    "star": 0,
+    "lightPollution": 0,
+    "moon": 0,
+    "weather": 0
+   },
+   "topEntities": [
+    {
+     "name": "변산반도 고사포 야영장",
+     "genrankSlug": "변산반도-고사포-야영장",
+     "count": 4,
+     "campsiteSlug": "byeonsan-gosapo"
+    },
+    {
+     "name": "태안해안 학암포 야영장",
+     "genrankSlug": "태안해안-학암포-야영장",
+     "count": 4,
+     "campsiteSlug": "taean-hakampo"
+    },
+    {
+     "name": "가야산 백운동 야영장",
+     "genrankSlug": "가야산-백운동-야영장",
+     "count": 3,
+     "campsiteSlug": "gayasan-baegundong"
+    },
+    {
+     "name": "덕유산 덕유대 야영장",
+     "genrankSlug": "덕유산-덕유대-야영장",
+     "count": 3,
+     "campsiteSlug": "deogyusan-deogyudae"
+    },
+    {
+     "name": "구룡야영장 (치악산)",
+     "genrankSlug": "구룡야영장-치악산",
+     "count": 2,
+     "campsiteSlug": "chiaksan-guryong"
+    },
+    {
+     "name": "북한산 사기막야영장",
+     "genrankSlug": "북한산-사기막야영장",
+     "count": 2,
+     "campsiteSlug": "bukhansan-sagimak"
+    },
+    {
+     "name": "소금강",
+     "genrankSlug": "소금강",
+     "count": 2,
+     "campsiteSlug": "odaesan-sogeumgang"
+    },
+    {
+     "name": "월악산 닷돈재2 특화야영장",
+     "genrankSlug": "월악산-닷돈재2-특화야영장",
+     "count": 2,
+     "campsiteSlug": "woraksan-datdonjae"
+    },
+    {
+     "name": "지리산 달궁 자동차 야영장",
+     "genrankSlug": "지리산-달궁-자동차-야영장",
+     "count": 2,
+     "campsiteSlug": "jirisan-dalgung"
+    },
+    {
+     "name": "지리산 소막골 야영장",
+     "genrankSlug": "지리산-소막골-야영장",
+     "count": 2,
+     "campsiteSlug": "jirisan-somakgol"
+    },
+    {
+     "name": "태안해안 몽산포 야영장",
+     "genrankSlug": "태안해안-몽산포-야영장",
+     "count": 2,
+     "campsiteSlug": "taean-mongsanpo"
+    },
+    {
+     "name": "한려해상 학동",
+     "genrankSlug": "한려해상-학동",
+     "count": 2,
+     "campsiteSlug": "hallyeo-hakdong"
+    }
+   ],
+   "responses": [
+    {
+     "modelId": "anthropic/claude-haiku-5.5",
+     "modelName": "Claude Haiku 5.5",
+     "measuredAt": "2026-12-26T16:03:19.56+00:00",
+     "excerpt": "국립공원공단이 여름 성수기에 주제별로 추천한 야영장이 있어요. 목적에 따라 골라 보시면 됩니다. 다만 아래 정보는 2026년 여름 기준이라, 계절이 다르면 실제 여건은 달라질 수 있어요. 물놀이·계곡형 - 지리산 소막골, 가야산 백운동, 월악산 덕주 야영장이 꼽혔어요. 숲그늘이 짙고 계곡을 끼고 있어 더위를 피하기 좋다고 소개됐습니다. 물놀이를 즐기기 좋은 야영장으로는 지리산 소막골…",
+     "length": 1134,
+     "entityCount": 11,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "google/gemini-3.5-flash-lite",
+     "modelName": "Gemini 3.5 Flash-Lite",
+     "measuredAt": "2026-12-26T16:03:19.081+00:00",
+     "excerpt": "국립공원 야영장은 나라에서 직접 관리하여 시설이 깔끔하고 가격이 매우 저렴하며, 천혜의 자연환경을 누릴 수 있어 캠퍼들 사이에서 인기가 아주 높습니다. 취향(계곡, 바다, 숲, 편의성 등)에 따라 가장 평이 좋고 캠핑하기 좋은 국립공원 야영장들을 추천해 드립니다. --- ### 1. 물놀이와 계곡 캠핑의 성지 * 월악산국립공원 닷돈재자동차야영장 / 풀옵션야영장 * 특징: 국립공원 캠핑장…",
+     "length": 1351,
+     "entityCount": 6,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "openai/gpt-6-luna",
+     "modelName": "GPT-6 Luna",
+     "measuredAt": "2026-12-26T16:03:23.233+00:00",
+     "excerpt": "취향 따라 다르지만, 처음 가는 캠핑이면 덕유산 덕유대 야영장을 먼저 추천해요. 숲속에서 쉬고 산책하기 좋고, 자동차야영지와 캠핑카 전용 구역 등 선택지도 있어요. 다만 지금처럼 겨울엔 덕유대1 일반야영장이 동절기 폐쇄라 덕유대2 등 운영 구역을 확인해야 합니다. (reservation.knps.or.kr) 취향별로 고르면: - 숲·산 캠핑: 덕유산 덕유대 — 자연 속에서 여유롭게 쉬고…",
+     "length": 1272,
+     "entityCount": 4,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "serpapi/google-ai-overview",
+     "modelName": "Google AI Overviews",
+     "measuredAt": "2026-12-26T16:03:24.159+00:00",
+     "excerpt": "국립공원 야영장은 자연경관이 뛰어나고 요금이 합리적이지만, 캠핑 스타일에 따라 시설 차이가 큽니다. 가족 단위의 쾌적한 오토캠핑을 원한다면 덕유산 덕유대야영장이나 변산반도 고사포2야영장 을 가장 추천합니다. 선호하는 환경과 캠핑 형태에 맞춰 선택할 수 있도록 주요 명소를 테마별로 정리했습니다. ## 1. 울창한 숲과 계곡형 (산림욕·등산 연계) - 덕유산국립공원 덕유대야영장: 국내 최대…",
+     "length": 1983,
+     "entityCount": 8,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "serpapi/naver-ai-mode",
+     "modelName": "Naver AI Tab",
+     "measuredAt": "2026-12-26T16:03:28.26+00:00",
+     "excerpt": "덕유대야영장은 구천동 계곡과 숲을 즐기기 좋고, 백운동야영장은 가야산 단풍과 탐방로를 함께 즐기기 좋아요. 용하야영장은 계곡 가까이에서 캠핑하기 좋지만, 차량을 사이트까지 가져갈 수 없어 짐을 옮겨야 합니다. [1, 2, 3] ### 계곡과 숲을 즐기는 추천 야영장 6곳 #### 덕유대야영장: 국내 최대 규모와 구천동 계곡 전북 무주 구천동 계곡을 따라 숲속에 자리한 국립공원 야영장 중…",
+     "length": 1921,
+     "entityCount": 6,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "serpapi/naver-ai-overview",
+     "modelName": "Naver AI Briefing",
+     "measuredAt": "2026-12-26T16:03:16.533+00:00",
+     "excerpt": "국립공원 야영장 중 캠핑하기 좋은 곳을 선택할 때는 계절별 운영 여부, 제공되는 시설, 그리고 선호하는 캠핑 스타일에 따라 달라질 수 있습니다. ### 캠핑장 선택 시 고려사항 * 운영 시기 및 예약 방식: 국립공원 야영장은 전면 추첨제로 운영되며, 짝수월 1일\\~5일에 다음 두 달 치를 신청할 수 있습니다.[2] 일부 야영장은 연중 운영되지만, 겨울철에는 운영 여부가 다르므로 예약 시…",
+     "length": 574,
+     "entityCount": 7,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    }
+   ]
+  },
+  {
+   "slug": "campsites-best-general",
+   "text": "시설 좋은 오토캠핑장 추천해 줘",
+   "weekStart": "2026-12-27",
+   "modelCount": 6,
+   "responseCount": 6,
+   "mentions": {
+    "star": 0,
+    "lightPollution": 0,
+    "moon": 0,
+    "weather": 0
+   },
+   "topEntities": [
+    {
+     "name": "한탄강관광지 오토캠핑장",
+     "genrankSlug": "한탄강관광지-오토캠핑장",
+     "count": 3,
+     "campsiteSlug": "hantangang-auto"
+    },
+    {
+     "name": "김포한강오토캠핑장",
+     "genrankSlug": "김포한강오토캠핑장",
+     "count": 2,
+     "campsiteSlug": "gimpo-hangang"
+    },
+    {
+     "name": "담양 금성산성 캠핑장",
+     "genrankSlug": "담양-금성산성-캠핑장",
+     "count": 2,
+     "campsiteSlug": "damyang-geumseong"
+    },
+    {
+     "name": "솔섬 오토캠핑장",
+     "genrankSlug": "솔섬-오토캠핑장",
+     "count": 2,
+     "campsiteSlug": null
+    },
+    {
+     "name": "(주)자연촌 여주참숯마을",
+     "genrankSlug": "주-자연촌-여주참숯마을",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "가평 캠프게이트",
+     "genrankSlug": "가평-캠프게이트",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "강릉 유메모리 캠핑장",
+     "genrankSlug": "강릉-유메모리-캠핑장",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "고성 봉수대오토캠핑장",
+     "genrankSlug": "고성-봉수대오토캠핑장",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "라온글램핑오토캠핑장",
+     "genrankSlug": "라온글램핑오토캠핑장",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "망상오토캠핑리조트 (든바다)",
+     "genrankSlug": "망상오토캠핑리조트-든바다",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "밀양 미르오토캠핑장",
+     "genrankSlug": "밀양-미르오토캠핑장",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "성남 율동공원 오토캠핑장",
+     "genrankSlug": "성남-율동공원-오토캠핑장",
+     "count": 1,
+     "campsiteSlug": "seongnam-yuldong"
+    }
+   ],
+   "responses": [
+    {
+     "modelId": "anthropic/claude-haiku-5.5",
+     "modelName": "Claude Haiku 5.5",
+     "measuredAt": "2026-12-26T15:31:14.512+00:00",
+     "excerpt": "겨울철이라 난방, 온수 샤워, 사계절 운영 여부를 기준으로 골랐습니다. 아래 정보는 주로 블로그와 여행 매체 글에서 가져왔고, 일부는 2년 가까이 된 자료라 방문 전에 영업 여부와 시설을 꼭 확인하세요. 수도권·중부 - 자라섬 캠핑장(경기 가평): 2025년 가을 카카오내비 검색 데이터 분석에서 1위로 꼽혔고, 수도권에서 접근성이 좋으며 규모가 큽니다. 수도권 접근성 최강, 대규모…",
+     "length": 1095,
+     "entityCount": 8,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "google/gemini-3.5-flash-lite",
+     "modelName": "Gemini 3.5 Flash-Lite",
+     "measuredAt": "2026-12-26T15:31:05.578+00:00",
+     "excerpt": "시설이 깔끔하고 관리가 잘 되어 있어 캠퍼들 사이에서 ‘만족도가 높다’고 소문난 오토캠핑장들을 지역별로 추천해 드립니다. 화장실, 개수대, 샤워실 등의 편의시설이 쾌적하거나 뷰가 훌륭한 곳들 위주로 골라보았습니다. --- ### 1. 경기·수도권 인근 * 가평 캠프게이트 * 특징: 수도권 근교에서 시설 좋기로 손꼽히는 오토캠핑장 중 하나입니다. 관리가 매우 깔끔하게 잘 되며, 온수가 펑펑…",
+     "length": 1242,
+     "entityCount": 5,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "openai/gpt-6-luna",
+     "modelName": "GPT-6 Luna",
+     "measuredAt": "2026-12-26T15:31:10.937+00:00",
+     "excerpt": "시설을 화장실·샤워실 같은 기본 편의시설과 가족 부대시설 기준으로 보면, 아래 캠핑장들이 괜찮아요. - 성남 율동공원 오토캠핑장 — 수도권에서 가기 편하고, 어린이·숲 놀이터와 반려견 놀이터 등 부대시설이 잘 갖춰져 있어요. 비교적 새로 조성된 캠핑장이고, 예약은 추첨제로 운영됩니다. (camping.isdc.co.kr) - 파주 임진각 평화누리캠핑장 — 오토캠핑 외에도 카라반·렌탈 캠핑…",
+     "length": 1016,
+     "entityCount": 4,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "serpapi/google-ai-overview",
+     "modelName": "Google AI Overviews",
+     "measuredAt": "2026-12-26T15:31:18.544+00:00",
+     "excerpt": "부대시설·관리 상태·접근성 기준으로 보면 화왕산오토캠핑장(경남 창녕)과 더시크릿가든 캠프지라운드(강원 춘천) 가 만족도가 높고, 수도권 당일·단기 접근성까지 따지면 김포한강오토캠핑장이나 (주)자연촌 여주참숯마을도 선택지에 들어갑니다. ## 공용시설·관리 중심 추천 - 화왕산오토캠핑장 - 주소 / 평점: 경상남도 창녕군 계성면 계성화왕산로 235 · 평점 5.0 - 특징: 후기에서 공용…",
+     "length": 1499,
+     "entityCount": 4,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "serpapi/naver-ai-mode",
+     "modelName": "Naver AI Tab",
+     "measuredAt": "2026-12-26T15:31:12.398+00:00",
+     "excerpt": "시설이 좋은 곳으로 한탄강관광지 오토캠핑장, 파인트리글램핑, 석산계곡 코코비발디글램핑 카라반 오토캠핑장을 추천해요. 한탄강관광지 오토캠핑장은 무선 인터넷과 남녀 구분 화장실을 갖췄고, 파인트리글램핑은 아이들을 위한 시설이 많다는 후기가 있어요. [1, 2, 3, 4, 5] ### 한탄강관광지 오토캠핑장 - 한탄강관광지 오토캠핑장 무선 인터넷과 남녀 구분 화장실을 갖췄고, 단체 이용도…",
+     "length": 3346,
+     "entityCount": 10,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "serpapi/naver-ai-overview",
+     "modelName": "Naver AI Briefing",
+     "measuredAt": "2026-12-26T15:31:12.159+00:00",
+     "excerpt": "시설이 좋은 오토캠핑장을 찾으신다면, 아이들 놀거리나 오션뷰, 편의시설의 청결도 등 선호하는 조건에 따라 다양한 곳을 고려해 보실 수 있습니다. ### 시설 및 특징 비교[1] [2] 캠핑장 이름 주요 특징 추천 대상 --- --- --- 연천 한탄강관광지 오토캠핑장 아이들 놀거리 풍부, 다양한 숙박시설 보유 영유아 동반 가족, 캠핑 초보 밀양 미르오토캠핑장 물놀이 및 트램펄린 등 어린이…",
+     "length": 716,
+     "entityCount": 5,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    }
+   ]
+  },
+  {
+   "slug": "campsites-best-general-2",
+   "text": "아이들 놀거리 많은 캠핑장 추천해 줘",
+   "weekStart": "2026-12-27",
+   "modelCount": 6,
+   "responseCount": 6,
+   "mentions": {
+    "star": 2,
+    "lightPollution": 0,
+    "moon": 0,
+    "weather": 2
+   },
+   "topEntities": [
+    {
+     "name": "가평 산바라기 캠핑장",
+     "genrankSlug": "가평-산바라기-캠핑장",
+     "count": 2,
+     "campsiteSlug": "gapyeong-sanbaragi"
+    },
+    {
+     "name": "알멕스랜드",
+     "genrankSlug": "알멕스랜드",
+     "count": 2,
+     "campsiteSlug": null
+    },
+    {
+     "name": "용인 나인힐스 캠핑장",
+     "genrankSlug": "용인-나인힐스-캠핑장",
+     "count": 2,
+     "campsiteSlug": "yongin-ninehills"
+    },
+    {
+     "name": "제천 캠핑랜드",
+     "genrankSlug": "제천-캠핑랜드",
+     "count": 2,
+     "campsiteSlug": null
+    },
+    {
+     "name": "포천 대회산 캠핑장",
+     "genrankSlug": "포천-대회산-캠핑장",
+     "count": 2,
+     "campsiteSlug": null
+    },
+    {
+     "name": "가평 너의 아지트가 되어줄게",
+     "genrankSlug": "가평-너의-아지트가-되어줄게",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "가평 에버그린 캠핑장",
+     "genrankSlug": "가평-에버그린-캠핑장",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "고창갯벌 오토캠핑&글램핑장",
+     "genrankSlug": "고창갯벌-오토캠핑-글램핑장",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "나인힐스",
+     "genrankSlug": "나인힐스",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "남양주 해자연 캠핑장",
+     "genrankSlug": "남양주-해자연-캠핑장",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "노리터키즈캠핑장",
+     "genrankSlug": "노리터키즈캠핑장",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "노을캠핑장",
+     "genrankSlug": "노을캠핑장",
+     "count": 1,
+     "campsiteSlug": "noeul-camping"
+    }
+   ],
+   "responses": [
+    {
+     "modelId": "anthropic/claude-haiku-5.5",
+     "modelName": "Claude Haiku 5.5",
+     "measuredAt": "2026-12-26T15:37:19.394+00:00",
+     "excerpt": "겨울이라 썰매장, 온수 수영장, 실내 놀이터가 있는 곳을 먼저 골랐어요. 여름 물놀이 시설은 여름철 운영 여부를 따로 확인해야 해요. ## 사계절·겨울에도 좋은 키즈 캠핑장 - 홍성 세울터 캠핑장(충남): 사계절 썰매장과 계절에 따라 야외 수영장, 야외 트램펄린, 태권도 캠프가 운영되고 있어 겨울 썰매를 즐기기 좋아요. - 용인 나인힐스 캠핑장(경기): 온수수영장이 있어 겨울에도 아이들이…",
+     "length": 1505,
+     "entityCount": 13,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "google/gemini-3.5-flash-lite",
+     "modelName": "Gemini 3.5 Flash-Lite",
+     "measuredAt": "2026-12-26T15:38:28.791+00:00",
+     "excerpt": "아이들이 지루할 틈 없이 놀거리가 다양하고, 부모님들도 비교적 편하게 쉴 수 있어 평점이 높은 키즈 특화 캠핑장 및 가족 캠핑장들을 지역별로 추천해 드립니다. --- ### 1. 충북 제천 — 제천 캠핑랜드 * 특징: ‘캠핑장의 에버랜드’라는 별칭이 있을 정도로 아이들을 위한 놀이시설이 압도적인 곳입니다. * 놀거리: 사계절 운영되는 온수 워터파크(수영장)를 비롯해 범퍼카, 튜브 범퍼카,…",
+     "length": 1587,
+     "entityCount": 4,
+     "tags": {
+      "star": true,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "openai/gpt-6-luna",
+     "modelName": "GPT-6 Luna",
+     "measuredAt": "2026-12-26T15:37:16.641+00:00",
+     "excerpt": "출발 지역을 몰라서 겨울에도 아이들이 놀기 좋은 곳 위주로 골라봤어요. - 나인힐스 — 경기 용인: 사계절 온수풀과 실내 키즈카페가 있어 날씨 영향을 덜 받아요. 바이킹·레이싱카 같은 놀거리도 등록돼 있어요. (camfit.co.kr) - 캠프다온 — 경기 포천: 실내 온수풀에 트램펄린, 사계절 튜브썰매, 짚라인이 있어 활동적인 아이들에게 잘 맞아 보여요. 풀타프존에는 냉난방 시설도…",
+     "length": 1035,
+     "entityCount": 4,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": true
+     }
+    },
+    {
+     "modelId": "serpapi/google-ai-overview",
+     "modelName": "Google AI Overviews",
+     "measuredAt": "2026-12-26T15:37:14.441+00:00",
+     "excerpt": "아이들 놀거리가 탄탄한 키즈 캠핑장으로는 수도권 기준 대회산캠핑장, 한터팜오토캠핑장, 용인 휴 캠핑장, 그리고 체험·목장형으로 꼽히는 춘천 해피초원목장과 가평 산바라기 가 대표적입니다. ## 추천 캠핑장 비교 캠핑장 위치 주요 놀거리·특징 참고 요금·평점 대회산캠핑장 경기 포천시 영북면 대회산리 79-89 실내놀이터, 썰매장, 체험, (계절형) 수영장 6만~8만원대 / 4.5점…",
+     "length": 1020,
+     "entityCount": 5,
+     "tags": {
+      "star": true,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "serpapi/naver-ai-mode",
+     "modelName": "Naver AI Tab",
+     "measuredAt": "2026-12-26T15:37:26.576+00:00",
+     "excerpt": "아이들과 함께라면 대부도 글램탑 럭셔리 글램핑 & 키즈 수영장 캠핑장을 추천해요. 모래놀이와 수영장, 공놀이를 즐길 수 있고, 양주르 글램핑 캠핑장에는 동물 먹이 체험과 에어바운스도 있어요. [1, 2] ### 대부도 글램탑 럭셔리 글램핑 & 키즈 수영장 캠핑장 - 대부도 글램탑 럭셔리 글램핑 & 키즈 수영장 캠핑장 아이들이 모래놀이를 좋아한다면 이곳이 잘 맞아요. 방문 후기에는…",
+     "length": 2168,
+     "entityCount": 7,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "serpapi/naver-ai-overview",
+     "modelName": "Naver AI Briefing",
+     "measuredAt": "2026-12-26T15:37:55.229+00:00",
+     "excerpt": "아이와 함께 즐길 거리가 많은 캠핑장으로는 놀이시설과 편의시설이 잘 갖춰진 곳들이 추천됩니다. ### 아이와 함께 가기 좋은 캠핑장 추천[1] [2] 캠핑장 이름 주요 놀거리 특징 --- --- --- 원더포레스트 키즈캠핑장 모래놀이, 트램폴린, 수영장 부지가 깔끔하게 정돈되어 있고 놀이시설이 알차게 갖춰져 있습니다. 알멕스랜드 실내 키즈 놀이터, 트램펄린, 눈썰매장 겨울철에도 실내…",
+     "length": 694,
+     "entityCount": 8,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": true
+     }
+    }
+   ]
+  },
+  {
+   "slug": "campsites-best-general-3",
+   "text": "장비 없이 갈 수 있는 글램핑장 추천해 줘",
+   "weekStart": "2026-12-27",
+   "modelCount": 6,
+   "responseCount": 6,
+   "mentions": {
+    "star": 0,
+    "lightPollution": 0,
+    "moon": 0,
+    "weather": 0
+   },
+   "topEntities": [
+    {
+     "name": "글램비 글램핑",
+     "genrankSlug": "글램비-글램핑",
+     "count": 2,
+     "campsiteSlug": null
+    },
+    {
+     "name": "양주르 글램핑 캠핑장",
+     "genrankSlug": "양주르-글램핑-캠핑장",
+     "count": 2,
+     "campsiteSlug": null
+    },
+    {
+     "name": "포천 글램파크 카라반",
+     "genrankSlug": "포천-글램파크-카라반",
+     "count": 2,
+     "campsiteSlug": null
+    },
+    {
+     "name": "가평 글램스테이",
+     "genrankSlug": "가평-글램스테이",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "가평 스페인마을 풀램핑",
+     "genrankSlug": "가평-스페인마을-풀램핑",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "가평 오하브 글램핑",
+     "genrankSlug": "가평-오하브-글램핑",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "대부도 글램탑 럭셔리 글램핑 & 키즈 수영장 캠핑장",
+     "genrankSlug": "대부도-글램탑-럭셔리-글램핑-키즈-수영장-캠핑장",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "별빛숲캠핑바베큐",
+     "genrankSlug": "별빛숲캠핑바베큐",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "비토노을숲",
+     "genrankSlug": "비토노을숲",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "사천 비토애 글램핑",
+     "genrankSlug": "사천-비토애-글램핑",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "서울북한산럭셔리카라반&수영장글램핑",
+     "genrankSlug": "서울북한산럭셔리카라반-수영장글램핑",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "서초바글",
+     "genrankSlug": "서초바글",
+     "count": 1,
+     "campsiteSlug": null
+    }
+   ],
+   "responses": [
+    {
+     "modelId": "anthropic/claude-haiku-5.5",
+     "modelName": "Claude Haiku 5.5",
+     "measuredAt": "2026-12-26T15:27:55.663+00:00",
+     "excerpt": "글램핑은 대부분 침구, 텐트형 숙소, 취사 도구가 기본으로 갖춰져 있어서 개인 장비가 거의 필요 없습니다. 다만 장비 제공 범위는 업체마다 다르니 예약 전에 꼭 확인하세요. 검색에서 찾은 곳들은 다음과 같습니다. 1. 안산 대부도 글램탑 럭셔리 글램핑 & 키즈 수영장 몸만 와도 되도록 준비된 곳으로 소개됩니다. 겨울에도 따뜻하도록 더블 난방 시스템을 갖췄고, 실내 보드게임과 야외 스포츠…",
+     "length": 1076,
+     "entityCount": 5,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "google/gemini-3.5-flash-lite",
+     "modelName": "Gemini 3.5 Flash-Lite",
+     "measuredAt": "2026-12-26T15:27:51.173+00:00",
+     "excerpt": "글램핑(Glamping) 자체가 텐트, 침구, 조리도구, 바베큐 그릴 등 캠핑 장비가 모두 갖추어져 있어 장비 없이 '몸만 가도 되는' 형태의 여행을 뜻합니다. 그중에서도 특히 시설이 깔끔하고, 마트 픽업 서비스나 식재료 패키지 등을 제공해 정말 손쉽게 다녀올 수 있는 인기 글램핑장들을 지역별로 추천해 드립니다. --- ### 1. 서울 근교 / 경기·인천권 * 가평 오하브글램핑 *…",
+     "length": 1455,
+     "entityCount": 6,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "openai/gpt-6-luna",
+     "modelName": "GPT-6 Luna",
+     "measuredAt": "2026-12-26T15:28:40.518+00:00",
+     "excerpt": "서울·수도권 기준으로 텐트나 침낭 같은 개인 캠핑 장비 없이 가기 좋은 곳을 골라봤어요. 1. 양주 잼잼 글램핑&카라반 — 가까운 곳에서 편하게 대형 카라반·우드캐빈에 침대와 개별 주방·욕실이 있고, 바비큐 그릴·숯은 옵션으로 신청할 수 있어요. 수영장과 매점도 있어 가족 나들이에 특히 편합니다. (yangjujamjam.com) 2. 포천 탑글램핑 — 조리도구까지 챙기기 번거롭다면…",
+     "length": 893,
+     "entityCount": 3,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "serpapi/google-ai-overview",
+     "modelName": "Google AI Overviews",
+     "measuredAt": "2026-12-26T15:27:56.935+00:00",
+     "excerpt": "텐트나 조리도구 없이 몸만 가도 되는 글램핑장은 서울·수도권 근교와 지방 오션뷰·특색형 으로 나눠 고르면 실패가 적어요. 겨울철(12월)에는 난방 방식, 샤워·화장실이 객실 내부에 있는지, 바비큐·불멍 옵션 반입 규정을 먼저 확인하는 게 좋습니다. ## 서울·수도권 근교 (접근성·당일/1박 선택지) - 카라반·우드캐빈(숙박 및 당일 가능)과 당일 전용 몽골텐트·파티룸을 운영하며,…",
+     "length": 1028,
+     "entityCount": 4,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "serpapi/naver-ai-mode",
+     "modelName": "Naver AI Tab",
+     "measuredAt": "2026-12-26T15:27:55.517+00:00",
+     "excerpt": "장비 없이 방문할 곳으로 양주르 글램핑 캠핑장, 가평 글램스테이 글램핑 카라반 펜션, 파인벨리 럭셔리 글램핑 1호점을 추천해요. 세 곳 모두 네이버 예약을 지원하며, 침구와 취사도구 등 필요한 물품은 예약 전에 확인하는 편이 좋아요. [1, 2, 3] ### 양주르 글램핑 캠핑장 - 양주르 글램핑 캠핑장 경기도 양주시 장흥면에서 글램핑을 찾는다면 살펴볼 만한 곳이에요. 네이버 예약에서…",
+     "length": 1148,
+     "entityCount": 3,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "serpapi/naver-ai-overview",
+     "modelName": "Naver AI Briefing",
+     "measuredAt": "2026-12-26T15:27:48.472+00:00",
+     "excerpt": "장비 없이 편하게 이용할 수 있는 글램핑장으로는 강화도, 서울 근교, 경기 가평 등 다양한 지역에서 몸만 방문 가능한 곳들이 추천됩니다. ### 장비 없이 이용 가능한 글램핑장 특징 비교[1] [2] 글램핑장 주요 특징 위치 --- --- --- 별빛숲캠핑바베큐 독채 텐트, 키즈존, 초벌 바베큐 제공 강화도 서초바글 도심 속 캠핑 분위기, 차 없이 이용 가능 서울 근교 양주르 글램핑 독채…",
+     "length": 647,
+     "entityCount": 4,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    }
+   ]
+  },
+  {
+   "slug": "campsites-best-general-4",
+   "text": "카라반 시설 좋은 캠핑장 어디야?",
+   "weekStart": "2026-12-27",
+   "modelCount": 6,
+   "responseCount": 6,
+   "mentions": {
+    "star": 0,
+    "lightPollution": 0,
+    "moon": 0,
+    "weather": 0
+   },
+   "topEntities": [
+    {
+     "name": "코코비발디글램핑 카라반",
+     "genrankSlug": "코코비발디글램핑-카라반",
+     "count": 2,
+     "campsiteSlug": null
+    },
+    {
+     "name": "가평 쁘띠프랑스카라반캠핑장",
+     "genrankSlug": "가평-쁘띠프랑스카라반캠핑장",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "가평다온캠핑장",
+     "genrankSlug": "가평다온캠핑장",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "가화2372 카라반글램핑",
+     "genrankSlug": "가화2372-카라반글램핑",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "강화도 어반티지 글램핑 카라반",
+     "genrankSlug": "강화도-어반티지-글램핑-카라반",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "거제 포게더카라반",
+     "genrankSlug": "거제-포게더카라반",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "경주 감포누리캠핑글램핑",
+     "genrankSlug": "경주-감포누리캠핑글램핑",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "김포 여울지숲속캠핑장",
+     "genrankSlug": "김포-여울지숲속캠핑장",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "남양주 워커힐카라반캠핑장",
+     "genrankSlug": "남양주-워커힐카라반캠핑장",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "남양주 카라반2696",
+     "genrankSlug": "남양주-카라반2696",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "남이섬 마리나 카라반",
+     "genrankSlug": "남이섬-마리나-카라반",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "남해 설리와카라반",
+     "genrankSlug": "남해-설리와카라반",
+     "count": 1,
+     "campsiteSlug": null
+    }
+   ],
+   "responses": [
+    {
+     "modelId": "anthropic/claude-haiku-5.5",
+     "modelName": "Claude Haiku 5.5",
+     "measuredAt": "2026-12-26T16:09:31.281+00:00",
+     "excerpt": "지역과 시설 취향에 따라 고를 만한 카라반 캠핑장을 정리했어요. 다만 아래 정보 대부분은 예약 플랫폼이나 블로그에서 가져온 것이라, 방문 전에 최신 후기와 시설 운영 여부를 꼭 확인하세요. 수도권 근교 - 가평 쁘띠프랑스카라반캠핑장: 유럽풍 디자인과 야간 조명으로 유명하고, 내부에 개별 욕실과 침대, 냉난방 시설이 갖춰져 있어 초보자도 편하게 머물 수 있다고 소개됩니다. - 남양주…",
+     "length": 1226,
+     "entityCount": 13,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "google/gemini-3.5-flash-lite",
+     "modelName": "Gemini 3.5 Flash-Lite",
+     "measuredAt": "2026-12-26T16:10:27.841+00:00",
+     "excerpt": "카라반 캠핑은 장비를 따로 챙기지 않아도 돼 편리하지만, 시설 관리가 잘 되어 있어야 머무는 동안 쾌적합니다. 전국에서 시설이 깔끔하고 평이 좋은 대표적인 카라반 캠핑장들을 지역별로 소개해 드릴게요. --- ### 1. 수도권 / 근교 (접근성 좋은 곳) * 포천 캠프오후4시 * 특징: 유럽형 빈티지 카라반과 숲속 산장 같은 코지한 인테리어가 돋보이는 곳입니다. 카라반 간격이 넓고 조용한…",
+     "length": 1266,
+     "entityCount": 6,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "openai/gpt-6-luna",
+     "modelName": "GPT-6 Luna",
+     "measuredAt": "2026-12-26T16:10:10.683+00:00",
+     "excerpt": "지역 안 정하셨다면 수도권 기준으론 이 세 곳부터 볼 만해요. - 남이섬 마리나 카라반(춘천) — 카라반 안에 화장실·샤워실, 주방용품이 있고 관리동 매점과 공동 수영장도 있어요. 다만 사이트 간격이 좁다고 등록돼 있어요. (gocamping.or.kr) - 덕포진 숲속카라반파크(김포) — 숲속 분위기에 수영장·운동장·산책로가 있고, 고캠핑에 2026년 안전교육 이수 정보가 올라와…",
+     "length": 1016,
+     "entityCount": 3,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "serpapi/google-ai-overview",
+     "modelName": "Google AI Overviews",
+     "measuredAt": "2026-12-26T16:11:00.488+00:00",
+     "excerpt": "카라반 시설이 괜찮다고 평가받는 곳은 감성·리모델링 카라반, 부대시설·리조트형, 계곡·바다 뷰 위주로 나뉩니다. 수도권·강원·충청·전라·경상권 에서 검색·후기 기준으로 꼽히는 대표적인 곳들입니다. ## 감성·객실 컨디션 위주 - 어반티지 글램핑 카라반 펜션: 유럽 빈티지 카라반을 수입해 리모델링한 곳으로, 천연잔디와 고려산 주변의 조용한 분위기가 특징입니다. 평점 5/5(224개 리뷰).…",
+     "length": 1292,
+     "entityCount": 9,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "serpapi/naver-ai-mode",
+     "modelName": "Naver AI Tab",
+     "measuredAt": "2026-12-26T16:11:23.79+00:00",
+     "excerpt": "카라반 시설이 좋은 곳으로는 올덴카라반캠핑장 가평점, 서울북한산럭셔리카라반&수영장글램핑, 더클리프카라반캠핑장을 추천해요. 올덴은 카라반과 편의시설이 잘 갖춰져 있고, 서울북한산은 고급형 카라반에 샤워시설이 있으며, 더클리프는 카라반이 깨끗하다는 후기가 있습니다. [1, 2, 3, 4, 5, 6] ### 올덴카라반캠핑장 가평점 - 올덴카라반캠핑장 가평점 방문 후기에서는 카라반 내부가…",
+     "length": 3477,
+     "entityCount": 10,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "serpapi/naver-ai-overview",
+     "modelName": "Naver AI Briefing",
+     "measuredAt": "2026-12-26T16:09:28.187+00:00",
+     "excerpt": "카라반 시설이 좋은 캠핑장은 여행 목적과 선호하는 환경에 따라 다양한 곳이 추천될 수 있습니다. ### 추천 캠핑장 비교[1] [10] 캠핑장 이름 주요 특징 추천 대상 --- --- --- 서정캠프카라반 강릉 바다 인근, 여유로운 여행 강릉 1박 2일 여행, 커플 여행 가화2372 카라반글램핑 서울 근교, 자연 속 휴식 및 바비큐 서울 근교 커플 여행, 주말 1박 코코비발디글램핑 카라반…",
+     "length": 659,
+     "entityCount": 5,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    }
+   ]
+  },
+  {
+   "slug": "campsites-best-general-5",
+   "text": "애견 동반 가능한 캠핑장 추천해 줘",
+   "weekStart": "2026-12-27",
+   "modelCount": 6,
+   "responseCount": 6,
+   "mentions": {
+    "star": 0,
+    "lightPollution": 0,
+    "moon": 0,
+    "weather": 1
+   },
+   "topEntities": [
+    {
+     "name": "개네집캠핑장",
+     "genrankSlug": "개네집캠핑장",
+     "count": 3,
+     "campsiteSlug": null
+    },
+    {
+     "name": "가평 펫트리 캠핑파크",
+     "genrankSlug": "가평-펫트리-캠핑파크",
+     "count": 2,
+     "campsiteSlug": null
+    },
+    {
+     "name": "개똥이네애견캠핑장",
+     "genrankSlug": "개똥이네애견캠핑장",
+     "count": 2,
+     "campsiteSlug": null
+    },
+    {
+     "name": "캠핑중DOG",
+     "genrankSlug": "캠핑중dog",
+     "count": 2,
+     "campsiteSlug": null
+    },
+    {
+     "name": "홍천 그자리 야영장",
+     "genrankSlug": "홍천-그자리-야영장",
+     "count": 2,
+     "campsiteSlug": null
+    },
+    {
+     "name": "가평 라온 캠핑장",
+     "genrankSlug": "가평-라온-캠핑장",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "가평 유명산고모네 애견동반 캠핑장",
+     "genrankSlug": "가평-유명산고모네-애견동반-캠핑장",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "강아지캠핑 라온힐",
+     "genrankSlug": "강아지캠핑-라온힐",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "곰돌이캠핑장",
+     "genrankSlug": "곰돌이캠핑장",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "광명도덕산캠핑장",
+     "genrankSlug": "광명도덕산캠핑장",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "괴산 강쥐들놀이터 캠핑장",
+     "genrankSlug": "괴산-강쥐들놀이터-캠핑장",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "괴산 루파니애견캠핑장",
+     "genrankSlug": "괴산-루파니애견캠핑장",
+     "count": 1,
+     "campsiteSlug": null
+    }
+   ],
+   "responses": [
+    {
+     "modelId": "anthropic/claude-haiku-5.5",
+     "modelName": "Claude Haiku 5.5",
+     "measuredAt": "2026-12-26T15:29:51.235+00:00",
+     "excerpt": "애견과 함께 갈 수 있는 캠핑장을 지역별로 정리했습니다. 대부분 블로그·가이드 글을 바탕으로 한 정보라서, 방문 전에 반드시 예약 페이지나 전화로 반려견 규정(견종·체중 제한, 입수 가능 여부)을 다시 확인하세요. 🏞️ 수도권·경기 - 펫트리 캠핑파크 (가평): 반려견 전용 놀이터와 펫 전용 수영장을 운영하고, 글램핑과 애견 샤워실을 갖췄습니다. 소형견부터 대형견까지 받으며 2견까지…",
+     "length": 2172,
+     "entityCount": 18,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "google/gemini-3.5-flash-lite",
+     "modelName": "Gemini 3.5 Flash-Lite",
+     "measuredAt": "2026-12-26T15:30:41.597+00:00",
+     "excerpt": "반려견과 눈치 보지 않고 편안하게 즐길 수 있는 인기 애견 동반·전용 캠핑장을 지역별로 추천해 드립니다. 반려견 전용 시설(운동장, 수영장 등)이 잘 갖추어진 곳들입니다. --- ### 1. 경기 / 수도권 근교 * 가평 라온 캠핑장 * 특징: 서울 근교 가평에 위치해 접근성이 좋으며, 반려견들이 안전하게 뛰어놀 수 있는 넓은 천연 잔디 운동장과 부대시설이 깔끔하게 잘 관리되어 있습니다.…",
+     "length": 1318,
+     "entityCount": 7,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "openai/gpt-6-luna",
+     "modelName": "GPT-6 Luna",
+     "measuredAt": "2026-12-26T15:30:24.705+00:00",
+     "excerpt": "수도권 기준으로는 아래 세 곳을 추천해요. - 개네집캠핑장 — 경기 파주 전 사이트가 개별 펜스형 타프존이고, 반려견 운동장도 따로 있어요. 계곡도 가까워요. 반려견 크기에 따른 운동장 구역이나 예약 조건은 문의해 보세요. (gocamping.or.kr) - 펫밀리 캠프 온 — 경기 가평 애견 운동장·수영장·샤워장이 있고, 바로 앞에 북한강 생태 산책로가 있어 강아지와 활동하기 좋아요.…",
+     "length": 2583,
+     "entityCount": 3,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "serpapi/google-ai-overview",
+     "modelName": "Google AI Overviews",
+     "measuredAt": "2026-12-26T15:30:02.033+00:00",
+     "excerpt": "반려견과 함께 편하게 캠핑을 즐기시려면 개별 울타리가 설치된 애견 전용 캠핑장을 선택하는 것이 가장 좋습니다. 목줄을 계속 잡고 있어야 하는 일반 동반 캠핑장과 달리, 오프리쉬(목줄 해제) 상태로 반려견이 안전하게 뛰어놀 수 있어 보호자와 강아지 모두 만족도가 높기 때문입니다. 캠핑 스타일과 지역에 따라 만족도가 높은 대표 추천지들을 정리해 드립니다. ## 1. 오프리쉬가 가능한 애견…",
+     "length": 1528,
+     "entityCount": 8,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": true
+     }
+    },
+    {
+     "modelId": "serpapi/naver-ai-mode",
+     "modelName": "Naver AI Tab",
+     "measuredAt": "2026-12-26T15:29:56.773+00:00",
+     "excerpt": "애견 동반 캠핑장으로 피카푸 피크닉앤글램핑 서울YMCA 도봉산점은 의정부시 호원동에 있고, 올덴카라반캠핑장 가평점은 가평군 청평면에 있어요. 개네집캠핑장은 파주시 적성면에 있으며, 방문 전 반려견 동반 조건과 예약 가능 여부를 확인하는 편이 좋아요. [1, 2, 3, 4, 5, 6] ### 피카푸 피크닉앤글램핑 서울YMCA 도봉산점 - 피카푸 피크닉앤글램핑 서울YMCA 도봉산점 방문…",
+     "length": 2975,
+     "entityCount": 10,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "serpapi/naver-ai-overview",
+     "modelName": "Naver AI Briefing",
+     "measuredAt": "2026-12-26T15:29:37.006+00:00",
+     "excerpt": "애견 동반이 가능한 캠핑장으로는 양양, 강원도 횡성, 서울 근교 등 다양한 지역에서 특색 있는 곳들을 찾아볼 수 있습니다. ### 애견 동반 캠핑장 특징 비교[1] [2] 캠핑장 주요 특징 위치/특징 --- --- --- 양양캠프장 펫 존 분리, 바다 산책 가능 소나무 숲, 송전해수욕장 인근 캠핑중DOG (횡성) 울타리 설치 사이트, 호텔급 샤워실 강원도 횡성, 넓은 운동장 보유…",
+     "length": 610,
+     "entityCount": 3,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    }
+   ]
+  },
+  {
+   "slug": "campsites-best-general-6",
+   "text": "예약하기 힘든 인기 캠핑장 어디야?",
+   "weekStart": "2026-12-27",
+   "modelCount": 6,
+   "responseCount": 6,
+   "mentions": {
+    "star": 2,
+    "lightPollution": 0,
+    "moon": 0,
+    "weather": 0
+   },
+   "topEntities": [
+    {
+     "name": "노을캠핑장",
+     "genrankSlug": "노을캠핑장",
+     "count": 4,
+     "campsiteSlug": "noeul-camping"
+    },
+    {
+     "name": "연곡해변 솔향기캠핑장",
+     "genrankSlug": "연곡해변-솔향기캠핑장",
+     "count": 4,
+     "campsiteSlug": "yeongok-solhyanggi"
+    },
+    {
+     "name": "난지캠핑장",
+     "genrankSlug": "난지캠핑장",
+     "count": 2,
+     "campsiteSlug": "nanji-camping"
+    },
+    {
+     "name": "성남 율동공원 오토캠핑장",
+     "genrankSlug": "성남-율동공원-오토캠핑장",
+     "count": 2,
+     "campsiteSlug": "seongnam-yuldong"
+    },
+    {
+     "name": "영월 나조스트 캠핑장",
+     "genrankSlug": "영월-나조스트-캠핑장",
+     "count": 2,
+     "campsiteSlug": null
+    },
+    {
+     "name": "자라섬 캠핑장",
+     "genrankSlug": "자라섬-캠핑장",
+     "count": 2,
+     "campsiteSlug": "jaraseom-camping"
+    },
+    {
+     "name": "지리산 대경오토캠핑장",
+     "genrankSlug": "지리산-대경오토캠핑장",
+     "count": 2,
+     "campsiteSlug": null
+    },
+    {
+     "name": "충주 카누캠핑장",
+     "genrankSlug": "충주-카누캠핑장",
+     "count": 2,
+     "campsiteSlug": null
+    },
+    {
+     "name": "노을진캠핑장",
+     "genrankSlug": "노을진캠핑장",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "답게 캠핑장",
+     "genrankSlug": "답게-캠핑장",
+     "count": 1,
+     "campsiteSlug": null
+    },
+    {
+     "name": "망상오토캠핑리조트",
+     "genrankSlug": "망상오토캠핑리조트",
+     "count": 1,
+     "campsiteSlug": "mangsang-auto"
+    },
+    {
+     "name": "메이플 글램핑 1호점",
+     "genrankSlug": "메이플-글램핑-1호점",
+     "count": 1,
+     "campsiteSlug": null
+    }
+   ],
+   "responses": [
+    {
+     "modelId": "anthropic/claude-haiku-5.5",
+     "modelName": "Claude Haiku 5.5",
+     "measuredAt": "2026-12-26T15:39:51.664+00:00",
+     "excerpt": "예약이 특히 어려운 인기 캠핑장은 여러 곳이 있는데, 자료마다 시점이 달라서 지금 예약 가능 여부는 직접 확인하셔야 합니다. 자주 언급되는 인기 캠핑장 - 2023년 기사에서는 강릉 연곡솔향기 캠핑장, 지리산 대경오토 캠핑장, 충주 카누 캠핑장이 꼽혔습니다. 같은 기사에서 영월의 나조스트 캠핑장도 입소문이 나서 예약이 어려운 곳으로 소개됐고, '나조스트 자리가 있는 날 휴가를 맞춰라'는…",
+     "length": 957,
+     "entityCount": 11,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "google/gemini-3.5-flash-lite",
+     "modelName": "Gemini 3.5 Flash-Lite",
+     "measuredAt": "2026-12-26T15:39:52.042+00:00",
+     "excerpt": "캠핑 커뮤니티나 예약 플랫폼(캠핏, 인터파크 등)에서 ‘1초 컷’, ‘피켓팅(피가 튀는 티켓팅)’으로 악명 높은 대표적인 인기 캠핑장들은 다음과 같습니다. --- ### 1. 서울/수도권 및 도심형 (접근성 끝판왕) * 서울 노을캠핑장 (마포구) * 특징: 서울 한복판 노을공원에 위치해 탁 트인 잔디밭과 한강 야경, 그리고 드물게 ‘불멍’이 가능한 서울 대표 명소입니다. * 예약 난이도:…",
+     "length": 1351,
+     "entityCount": 7,
+     "tags": {
+      "star": true,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "openai/gpt-6-luna",
+     "modelName": "GPT-6 Luna",
+     "measuredAt": "2026-12-26T15:39:53.582+00:00",
+     "excerpt": "전국 기준으로 예약 경쟁이 특히 치열하다고 알려진 곳은 이런 곳들이 있어요. - 노을캠핑장(서울 마포) — 서울 도심 접근성과 노을 풍경으로 인기예요. 예약 오픈 때 경쟁이 치열하고, 취소 자리를 노려보라는 안내도 있습니다. (mediahub.seoul.go.kr) - 성남 율동공원 오토캠핑장(경기 성남) — 2025년 첫 예약 때 평균 경쟁률이 68대 1, 일부 텐트 사이트는 최고…",
+     "length": 905,
+     "entityCount": 4,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "serpapi/google-ai-overview",
+     "modelName": "Google AI Overviews",
+     "measuredAt": "2026-12-26T15:39:50.336+00:00",
+     "excerpt": "예약 경쟁이 치열하기로 꼽히는 국내 인기 캠핑장은 난지 캠핑장, 서울 노을 캠핑장, 강릉 연곡솔향기 캠핑장, 노을진캠핑장, 지리산 대경오토 캠핑장, 충주 카누 캠핑장 등이 대표적입니다. ## 지자체·접근성 좋은 곳 (오픈런 필수) - 서울 도심 접근성과 리모델링된 시설 덕분에 인기가 높으며, 매월 15일 14시부터 다음 달 예약을 받는 구조라 경쟁이 셉니다 (서울특별시 난지 캠핑장…",
+     "length": 933,
+     "entityCount": 6,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "serpapi/naver-ai-mode",
+     "modelName": "Naver AI Tab",
+     "measuredAt": "2026-12-26T15:39:57.856+00:00",
+     "excerpt": "양주르 글램핑 캠핑장, 메이플 글램핑 캠핑장 1호점, 메이플 글램핑 캠핑장 2호점은 리뷰가 많은 인기 캠핑장으로, 모두 네이버 예약을 지원합니다. 다만 확인된 자료만으로는 실제 예약 경쟁률이나 예약이 어려운 정도를 판단하기 어려워요. [1, 2, 3] ### 양주르 글램핑 캠핑장 - 양주르 글램핑 캠핑장 양주르 글램핑 캠핑장은 리뷰가 1만 7천 개 이상으로, 세 후보 중 가장 많습니다.…",
+     "length": 2163,
+     "entityCount": 6,
+     "tags": {
+      "star": false,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    },
+    {
+     "modelId": "serpapi/naver-ai-overview",
+     "modelName": "Naver AI Briefing",
+     "measuredAt": "2026-12-26T15:39:48.163+00:00",
+     "excerpt": "예약하기 힘든 인기 캠핑장으로는 수도권의 '집 밖으로'나 '선택적고립 캠핑장', 서울의 '노을캠핑장' 등이 언급되며, 지역별로 특색 있는 인기 캠핑장들이 있습니다.[1] [3] ### 지역별 인기 캠핑장 특징[1] [9] 지역 캠핑장 이름 주요 특징 인기 요인 --- --- --- --- 수도권 집 밖으로 캠핑장 계단식 사이트, 산뷰, 연예인 운영 프라이빗한 분위기, 산자락 풍경 수도권…",
+     "length": 682,
+     "entityCount": 8,
+     "tags": {
+      "star": true,
+      "lightPollution": false,
+      "moon": false,
+      "weather": false
+     }
+    }
+   ]
+  }
+ ]
+}

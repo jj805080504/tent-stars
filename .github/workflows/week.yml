@@ -1,0 +1,38 @@
+name: GenRank 주간 스냅샷
+
+on:
+  schedule:
+    - cron: "0 18 * * 0" # 일요일 18:00 UTC = 월요일 03:00 KST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: week-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: GenRank API v2 동기화
+        env:
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+        run: node scripts/sync-week.mjs
+      - name: 바뀐 경우에만 커밋
+        run: |
+          git add src/data/genrank-snapshot.json
+          if git diff --cached --quiet; then
+            echo "변경 없음"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: GenRank 주간 스냅샷 갱신"
+          git push

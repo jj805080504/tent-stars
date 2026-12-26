@@ -1,0 +1,895 @@
+{
+  "checked_at": "2026-12-27",
+  "lp_source": "David Lorenz (2025) Light Pollution Atlas — NASA/NOAA VIIRS DNB Annual v2 기반 천정 밤하늘 밝기 모델 (750m 격자)",
+  "lp_source_url": "https://djlorenz.github.io/astronomy/lp/",
+  "campsites": [
+    {
+      "slug": "yeongok-solhyanggi",
+      "name": "연곡해변 솔향기캠핑장",
+      "shortName": "연곡해변",
+      "regionSlug": "gangwon",
+      "regionKo": "강원",
+      "areaKo": "강릉시 연곡면",
+      "lat": 37.8617,
+      "lon": 128.8473,
+      "coordSource": "강릉관광개발공사·OSM",
+      "aliases": [
+        "연곡해변 솔향기캠핑장",
+        "솔향기캠핑장",
+        "연곡해변"
+      ],
+      "lp2025": {
+        "ratio": 6.242,
+        "mpsas": 19.85,
+        "bortle": 5
+      },
+      "lp2016": {
+        "ratio": 5.233,
+        "mpsas": 20.01,
+        "bortle": 5
+      },
+      "artificialGrowthPct": 19,
+      "totalSkyGrowthPct": 16
+    },
+    {
+      "slug": "byeonsan-gosapo",
+      "name": "변산반도 고사포 야영장",
+      "shortName": "고사포 야영장",
+      "regionSlug": "jeonbuk",
+      "regionKo": "전북",
+      "areaKo": "부안군 변산면",
+      "lat": 35.6626,
+      "lon": 126.5067,
+      "coordSource": "국립공원공단·OSM",
+      "aliases": [
+        "변산반도 고사포 야영장",
+        "고사포 야영장",
+        "고사포야영장"
+      ],
+      "lp2025": {
+        "ratio": 2.037,
+        "mpsas": 20.79,
+        "bortle": 4
+      },
+      "lp2016": {
+        "ratio": 1.317,
+        "mpsas": 21.09,
+        "bortle": 4
+      },
+      "artificialGrowthPct": 55,
+      "totalSkyGrowthPct": 31
+    },
+    {
+      "slug": "jaraseom-camping",
+      "name": "자라섬 캠핑장",
+      "shortName": "자라섬",
+      "regionSlug": "gyeonggi",
+      "regionKo": "경기",
+      "areaKo": "가평군 가평읍",
+      "lat": 37.8148,
+      "lon": 127.5236,
+      "coordSource": "가평군시설관리공단·OSM",
+      "aliases": [
+        "자라섬 캠핑장",
+        "자라섬캠핑장",
+        "자라섬"
+      ],
+      "lp2025": {
+        "ratio": 6.492,
+        "mpsas": 19.81,
+        "bortle": 5
+      },
+      "lp2016": {
+        "ratio": 3.824,
+        "mpsas": 20.29,
+        "bortle": 5
+      },
+      "artificialGrowthPct": 70,
+      "totalSkyGrowthPct": 55
+    },
+    {
+      "slug": "mangsang-auto",
+      "name": "망상오토캠핑리조트",
+      "shortName": "망상오토캠핑",
+      "regionSlug": "gangwon",
+      "regionKo": "강원",
+      "areaKo": "동해시 망상동",
+      "lat": 37.5906,
+      "lon": 129.0908,
+      "coordSource": "동해시시설관리공단·OSM",
+      "aliases": [
+        "망상오토캠핑리조트",
+        "망상 제2오토캠핑장",
+        "망상"
+      ],
+      "lp2025": {
+        "ratio": 4.653,
+        "mpsas": 20.12,
+        "bortle": 5
+      },
+      "lp2016": {
+        "ratio": 5.032,
+        "mpsas": 20.05,
+        "bortle": 5
+      },
+      "artificialGrowthPct": -8,
+      "totalSkyGrowthPct": -6
+    },
+    {
+      "slug": "noeul-camping",
+      "name": "노을캠핑장",
+      "shortName": "노을캠핑장",
+      "regionSlug": "seoul",
+      "regionKo": "서울",
+      "areaKo": "마포구 상암동",
+      "lat": 37.5714,
+      "lon": 126.8742,
+      "coordSource": "서울특별시 서부공원여가센터·OSM",
+      "aliases": [
+        "노을캠핑장",
+        "월드컵공원 노을캠핑장"
+      ],
+      "lp2025": {
+        "ratio": 56.74,
+        "mpsas": 17.6,
+        "bortle": 9
+      },
+      "lp2016": {
+        "ratio": 44.897,
+        "mpsas": 17.85,
+        "bortle": 8
+      },
+      "artificialGrowthPct": 26,
+      "totalSkyGrowthPct": 26
+    },
+    {
+      "slug": "jirisan-somakgol",
+      "name": "지리산 소막골 야영장",
+      "shortName": "지리산 소막골",
+      "regionSlug": "gyeongnam",
+      "regionKo": "경남",
+      "areaKo": "산청군 시천면",
+      "lat": 35.3587,
+      "lon": 127.8482,
+      "coordSource": "국립공원공단·OSM",
+      "aliases": [
+        "지리산 소막골 야영장",
+        "소막골 야영장",
+        "소막골야영장"
+      ],
+      "lp2025": {
+        "ratio": 1.958,
+        "mpsas": 20.82,
+        "bortle": 4
+      },
+      "lp2016": {
+        "ratio": 1.101,
+        "mpsas": 21.19,
+        "bortle": 4
+      },
+      "artificialGrowthPct": 78,
+      "totalSkyGrowthPct": 41
+    },
+    {
+      "slug": "taean-hakampo",
+      "name": "태안해안 학암포 야영장",
+      "shortName": "학암포 야영장",
+      "regionSlug": "chungnam",
+      "regionKo": "충남",
+      "areaKo": "태안군 원북면",
+      "lat": 36.8981,
+      "lon": 126.2012,
+      "coordSource": "국립공원공단·OSM",
+      "aliases": [
+        "태안해안 학암포 야영장",
+        "학암포 야영장",
+        "학암포오토캠핑장"
+      ],
+      "lp2025": {
+        "ratio": 4.136,
+        "mpsas": 20.22,
+        "bortle": 5
+      },
+      "lp2016": {
+        "ratio": 2.684,
+        "mpsas": 20.58,
+        "bortle": 4
+      },
+      "artificialGrowthPct": 54,
+      "totalSkyGrowthPct": 39
+    },
+    {
+      "slug": "yongin-ninehills",
+      "name": "용인 나인힐스 캠핑장",
+      "shortName": "용인 나인힐스",
+      "regionSlug": "gyeonggi",
+      "regionKo": "경기",
+      "areaKo": "용인시 처인구",
+      "lat": 37.1812,
+      "lon": 127.2725,
+      "coordSource": "고캠핑·OSM",
+      "aliases": [
+        "용인 나인힐스 캠핑장",
+        "나인힐스 캠핑장"
+      ],
+      "lp2025": {
+        "ratio": 14.757,
+        "mpsas": 19.01,
+        "bortle": 6
+      },
+      "lp2016": {
+        "ratio": 9.053,
+        "mpsas": 19.49,
+        "bortle": 6
+      },
+      "artificialGrowthPct": 63,
+      "totalSkyGrowthPct": 57
+    },
+    {
+      "slug": "jirisan-dalgung",
+      "name": "지리산 달궁 자동차 야영장",
+      "shortName": "지리산 달궁",
+      "regionSlug": "jeonbuk",
+      "regionKo": "전북",
+      "areaKo": "남원시 산내면",
+      "lat": 35.3519,
+      "lon": 127.5797,
+      "coordSource": "국립공원공단·OSM",
+      "aliases": [
+        "지리산 달궁 자동차 야영장",
+        "지리산 달궁1 야영장",
+        "달궁 야영장",
+        "달궁야영장"
+      ],
+      "lp2025": {
+        "ratio": 1.514,
+        "mpsas": 21.0,
+        "bortle": 4
+      },
+      "lp2016": {
+        "ratio": 0.849,
+        "mpsas": 21.33,
+        "bortle": 4
+      },
+      "artificialGrowthPct": 78,
+      "totalSkyGrowthPct": 36
+    },
+    {
+      "slug": "hantangang-auto",
+      "name": "한탄강관광지 오토캠핑장",
+      "shortName": "한탄강 오토캠핑",
+      "regionSlug": "gyeonggi",
+      "regionKo": "경기",
+      "areaKo": "연천군 전곡읍",
+      "lat": 38.0125,
+      "lon": 127.0681,
+      "coordSource": "연천군시설관리공단·OSM",
+      "aliases": [
+        "한탄강관광지 오토캠핑장",
+        "한탄강 오토캠핑장",
+        "한탄강관광지"
+      ],
+      "lp2025": {
+        "ratio": 9.79,
+        "mpsas": 19.42,
+        "bortle": 6
+      },
+      "lp2016": {
+        "ratio": 5.66,
+        "mpsas": 19.94,
+        "bortle": 5
+      },
+      "artificialGrowthPct": 73,
+      "totalSkyGrowthPct": 62
+    },
+    {
+      "slug": "seorakdong-camp",
+      "name": "설악동야영장",
+      "shortName": "설악동 야영장",
+      "regionSlug": "gangwon",
+      "regionKo": "강원",
+      "areaKo": "속초시 설악동",
+      "lat": 38.1726,
+      "lon": 128.5015,
+      "coordSource": "국립공원공단·OSM",
+      "aliases": [
+        "설악동야영장",
+        "설악동 야영장",
+        "설악산 설악동"
+      ],
+      "lp2025": {
+        "ratio": 3.333,
+        "mpsas": 20.41,
+        "bortle": 5
+      },
+      "lp2016": {
+        "ratio": 2.204,
+        "mpsas": 20.74,
+        "bortle": 4
+      },
+      "artificialGrowthPct": 51,
+      "totalSkyGrowthPct": 35
+    },
+    {
+      "slug": "woraksan-datdonjae",
+      "name": "월악산 닷돈재 야영장",
+      "shortName": "월악산 닷돈재",
+      "regionSlug": "chungbuk",
+      "regionKo": "충북",
+      "areaKo": "제천시 한수면",
+      "lat": 36.8669,
+      "lon": 128.1497,
+      "coordSource": "국립공원공단·OSM",
+      "aliases": [
+        "월악산 닷돈재2 특화야영장",
+        "월악산 닷돈재",
+        "닷돈재 야영장",
+        "닷돈재"
+      ],
+      "lp2025": {
+        "ratio": 1.774,
+        "mpsas": 20.89,
+        "bortle": 4
+      },
+      "lp2016": {
+        "ratio": 1.123,
+        "mpsas": 21.18,
+        "bortle": 4
+      },
+      "artificialGrowthPct": 58,
+      "totalSkyGrowthPct": 31
+    },
+    {
+      "slug": "pocheon-campdaon",
+      "name": "포천 캠프다온",
+      "shortName": "포천 캠프다온",
+      "regionSlug": "gyeonggi",
+      "regionKo": "경기",
+      "areaKo": "포천시 일동면",
+      "lat": 37.9822,
+      "lon": 127.3264,
+      "coordSource": "고캠핑·OSM",
+      "aliases": [
+        "포천 캠프다온",
+        "캠프다온"
+      ],
+      "lp2025": {
+        "ratio": 5.55,
+        "mpsas": 19.96,
+        "bortle": 5
+      },
+      "lp2016": {
+        "ratio": 4.653,
+        "mpsas": 20.12,
+        "bortle": 5
+      },
+      "artificialGrowthPct": 19,
+      "totalSkyGrowthPct": 16
+    },
+    {
+      "slug": "nanji-camping",
+      "name": "난지캠핑장",
+      "shortName": "난지캠핑장",
+      "regionSlug": "seoul",
+      "regionKo": "서울",
+      "areaKo": "마포구 상암동",
+      "lat": 37.5678,
+      "lon": 126.8768,
+      "coordSource": "서울특별시 미래한강본부·OSM",
+      "aliases": [
+        "난지캠핑장",
+        "한강 난지캠핑장"
+      ],
+      "lp2025": {
+        "ratio": 57.858,
+        "mpsas": 17.58,
+        "bortle": 9
+      },
+      "lp2016": {
+        "ratio": 45.781,
+        "mpsas": 17.82,
+        "bortle": 8
+      },
+      "artificialGrowthPct": 26,
+      "totalSkyGrowthPct": 26
+    },
+    {
+      "slug": "hallyeo-hakdong",
+      "name": "한려해상 학동 자동차야영장",
+      "shortName": "거제 학동",
+      "regionSlug": "gyeongnam",
+      "regionKo": "경남",
+      "areaKo": "거제시 동부면",
+      "lat": 34.7736,
+      "lon": 128.6391,
+      "coordSource": "국립공원공단·OSM",
+      "aliases": [
+        "한려해상 학동",
+        "학동 자동차야영장",
+        "학동야영장"
+      ],
+      "lp2025": {
+        "ratio": 3.399,
+        "mpsas": 20.39,
+        "bortle": 5
+      },
+      "lp2016": {
+        "ratio": 2.293,
+        "mpsas": 20.71,
+        "bortle": 4
+      },
+      "artificialGrowthPct": 48,
+      "totalSkyGrowthPct": 34
+    },
+    {
+      "slug": "seongnam-yuldong",
+      "name": "성남 율동공원 오토캠핑장",
+      "shortName": "성남 율동공원",
+      "regionSlug": "gyeonggi",
+      "regionKo": "경기",
+      "areaKo": "성남시 분당구",
+      "lat": 37.3792,
+      "lon": 127.1497,
+      "coordSource": "성남도시개발공사·OSM",
+      "aliases": [
+        "성남 율동공원 오토캠핑장",
+        "율동공원 오토캠핑장",
+        "율동공원 캠핑장"
+      ],
+      "lp2025": {
+        "ratio": 39.165,
+        "mpsas": 17.99,
+        "bortle": 8
+      },
+      "lp2016": {
+        "ratio": 32.857,
+        "mpsas": 18.18,
+        "bortle": 8
+      },
+      "artificialGrowthPct": 19,
+      "totalSkyGrowthPct": 19
+    },
+    {
+      "slug": "deogyusan-deogyudae",
+      "name": "덕유산 덕유대 야영장",
+      "shortName": "덕유산 덕유대",
+      "regionSlug": "jeonbuk",
+      "regionKo": "전북",
+      "areaKo": "무주군 설천면",
+      "lat": 35.8998,
+      "lon": 127.7819,
+      "coordSource": "국립공원공단·OSM",
+      "aliases": [
+        "덕유산 덕유대 야영장",
+        "덕유대 야영장",
+        "덕유대야영장"
+      ],
+      "lp2025": {
+        "ratio": 2.161,
+        "mpsas": 20.75,
+        "bortle": 4
+      },
+      "lp2016": {
+        "ratio": 1.958,
+        "mpsas": 20.82,
+        "bortle": 4
+      },
+      "artificialGrowthPct": 10,
+      "totalSkyGrowthPct": 7
+    },
+    {
+      "slug": "odaesan-sogeumgang",
+      "name": "오대산 소금강 자동차야영장",
+      "shortName": "오대산 소금강",
+      "regionSlug": "gangwon",
+      "regionKo": "강원",
+      "areaKo": "강릉시 연곡면",
+      "lat": 37.8181,
+      "lon": 128.7072,
+      "coordSource": "국립공원공단·OSM",
+      "aliases": [
+        "소금강",
+        "소금강 자동차야영장",
+        "소금강야영장"
+      ],
+      "lp2025": {
+        "ratio": 1.739,
+        "mpsas": 20.91,
+        "bortle": 4
+      },
+      "lp2016": {
+        "ratio": 1.291,
+        "mpsas": 21.1,
+        "bortle": 4
+      },
+      "artificialGrowthPct": 35,
+      "totalSkyGrowthPct": 20
+    },
+    {
+      "slug": "naejangsan-naejangho",
+      "name": "내장산 내장호야영장",
+      "shortName": "내장산 내장호",
+      "regionSlug": "jeonbuk",
+      "regionKo": "전북",
+      "areaKo": "정읍시 내장동",
+      "lat": 35.4892,
+      "lon": 126.8732,
+      "coordSource": "국립공원공단·OSM",
+      "aliases": [
+        "내장산 내장호야영장",
+        "내장호야영장",
+        "내장호 야영장"
+      ],
+      "lp2025": {
+        "ratio": 3.399,
+        "mpsas": 20.39,
+        "bortle": 5
+      },
+      "lp2016": {
+        "ratio": 2.433,
+        "mpsas": 20.66,
+        "bortle": 4
+      },
+      "artificialGrowthPct": 40,
+      "totalSkyGrowthPct": 28
+    },
+    {
+      "slug": "taean-mongsanpo",
+      "name": "태안해안 몽산포 야영장",
+      "shortName": "몽산포 야영장",
+      "regionSlug": "chungnam",
+      "regionKo": "충남",
+      "areaKo": "태안군 남면",
+      "lat": 36.6746,
+      "lon": 126.2882,
+      "coordSource": "국립공원공단·OSM",
+      "aliases": [
+        "태안해안 몽산포 야영장",
+        "태안 몽산포오션캠핑장",
+        "몽산포 야영장",
+        "몽산포"
+      ],
+      "lp2025": {
+        "ratio": 3.142,
+        "mpsas": 20.46,
+        "bortle": 5
+      },
+      "lp2016": {
+        "ratio": 1.92,
+        "mpsas": 20.84,
+        "bortle": 4
+      },
+      "artificialGrowthPct": 64,
+      "totalSkyGrowthPct": 42
+    },
+    {
+      "slug": "gayasan-baegundong",
+      "name": "가야산 백운동 야영장",
+      "shortName": "가야산 백운동",
+      "regionSlug": "gyeongbuk",
+      "regionKo": "경북",
+      "areaKo": "성주군 수륜면",
+      "lat": 35.8124,
+      "lon": 128.1419,
+      "coordSource": "국립공원공단·OSM",
+      "aliases": [
+        "가야산 백운동 야영장",
+        "백운동 야영장"
+      ],
+      "lp2025": {
+        "ratio": 2.248,
+        "mpsas": 20.72,
+        "bortle": 4
+      },
+      "lp2016": {
+        "ratio": 1.739,
+        "mpsas": 20.91,
+        "bortle": 4
+      },
+      "artificialGrowthPct": 29,
+      "totalSkyGrowthPct": 19
+    },
+    {
+      "slug": "chiaksan-guryong",
+      "name": "치악산 구룡 야영장",
+      "shortName": "치악산 구룡",
+      "regionSlug": "gangwon",
+      "regionKo": "강원",
+      "areaKo": "원주시 소초면",
+      "lat": 37.3921,
+      "lon": 128.0548,
+      "coordSource": "국립공원공단·OSM",
+      "aliases": [
+        "구룡야영장 (치악산)",
+        "치악산 구룡야영장",
+        "구룡야영장"
+      ],
+      "lp2025": {
+        "ratio": 3.824,
+        "mpsas": 20.29,
+        "bortle": 5
+      },
+      "lp2016": {
+        "ratio": 2.339,
+        "mpsas": 20.69,
+        "bortle": 4
+      },
+      "artificialGrowthPct": 63,
+      "totalSkyGrowthPct": 44
+    },
+    {
+      "slug": "bukhansan-sagimak",
+      "name": "북한산 사기막 야영장",
+      "shortName": "북한산 사기막",
+      "regionSlug": "gyeonggi",
+      "regionKo": "경기",
+      "areaKo": "고양시 덕양구",
+      "lat": 37.6741,
+      "lon": 126.9605,
+      "coordSource": "국립공원공단·OSM",
+      "aliases": [
+        "북한산 사기막야영장",
+        "사기막야영장",
+        "사기막 야영장"
+      ],
+      "lp2025": {
+        "ratio": 26.509,
+        "mpsas": 18.4,
+        "bortle": 7
+      },
+      "lp2016": {
+        "ratio": 20.973,
+        "mpsas": 18.65,
+        "bortle": 7
+      },
+      "artificialGrowthPct": 26,
+      "totalSkyGrowthPct": 25
+    },
+    {
+      "slug": "jungnang-camping",
+      "name": "중랑캠핑숲 가족캠핑장",
+      "shortName": "중랑캠핑숲",
+      "regionSlug": "seoul",
+      "regionKo": "서울",
+      "areaKo": "중랑구 망우동",
+      "lat": 37.6039,
+      "lon": 127.1104,
+      "coordSource": "서울특별시 동부공원여가센터·OSM",
+      "aliases": [
+        "중랑가족캠핑장",
+        "중랑캠핑숲",
+        "중랑캠핑숲 가족캠핑장"
+      ],
+      "lp2025": {
+        "ratio": 52.481,
+        "mpsas": 17.68,
+        "bortle": 9
+      },
+      "lp2016": {
+        "ratio": 40.724,
+        "mpsas": 17.95,
+        "bortle": 8
+      },
+      "artificialGrowthPct": 29,
+      "totalSkyGrowthPct": 28
+    },
+    {
+      "slug": "gimpo-hangang",
+      "name": "김포한강오토캠핑장",
+      "shortName": "김포한강캠핑",
+      "regionSlug": "gyeonggi",
+      "regionKo": "경기",
+      "areaKo": "김포시 하성면",
+      "lat": 37.7176,
+      "lon": 126.6478,
+      "coordSource": "김포시·OSM",
+      "aliases": [
+        "김포한강오토캠핑장",
+        "김포한강캠핑장"
+      ],
+      "lp2025": {
+        "ratio": 16.919,
+        "mpsas": 18.87,
+        "bortle": 7
+      },
+      "lp2016": {
+        "ratio": 13.384,
+        "mpsas": 19.11,
+        "bortle": 6
+      },
+      "artificialGrowthPct": 26,
+      "totalSkyGrowthPct": 25
+    },
+    {
+      "slug": "gapyeong-sanbaragi",
+      "name": "가평 산바라기 캠핑장",
+      "shortName": "가평 산바라기",
+      "regionSlug": "gyeonggi",
+      "regionKo": "경기",
+      "areaKo": "가평군 조종면",
+      "lat": 37.8492,
+      "lon": 127.3672,
+      "coordSource": "고캠핑·OSM",
+      "aliases": [
+        "가평 산바라기",
+        "산바라기 캠핑장",
+        "산바라기"
+      ],
+      "lp2025": {
+        "ratio": 5.233,
+        "mpsas": 20.01,
+        "bortle": 5
+      },
+      "lp2016": {
+        "ratio": 3.399,
+        "mpsas": 20.39,
+        "bortle": 5
+      },
+      "artificialGrowthPct": 54,
+      "totalSkyGrowthPct": 42
+    },
+    {
+      "slug": "damyang-geumseong",
+      "name": "담양 금성산성 오토캠핑장",
+      "shortName": "담양 금성산성",
+      "regionSlug": "jeonnam",
+      "regionKo": "전남",
+      "areaKo": "담양군 금성면",
+      "lat": 35.3675,
+      "lon": 127.0398,
+      "coordSource": "고캠핑·OSM",
+      "aliases": [
+        "담양 금성산성 캠핑장",
+        "금성산성 캠핑장"
+      ],
+      "lp2025": {
+        "ratio": 3.333,
+        "mpsas": 20.41,
+        "bortle": 5
+      },
+      "lp2016": {
+        "ratio": 2.481,
+        "mpsas": 20.65,
+        "bortle": 4
+      },
+      "artificialGrowthPct": 34,
+      "totalSkyGrowthPct": 24
+    },
+    {
+      "slug": "shinbulsan-basecamp",
+      "name": "신불산 베이스캠프",
+      "shortName": "신불산 베이스캠프",
+      "regionSlug": "gyeongnam",
+      "regionKo": "경남",
+      "areaKo": "울주군 상북면",
+      "lat": 35.5685,
+      "lon": 129.0772,
+      "coordSource": "고캠핑·OSM",
+      "aliases": [
+        "신불산베이스캠프",
+        "신불산 베이스캠프"
+      ],
+      "lp2025": {
+        "ratio": 7.159,
+        "mpsas": 19.72,
+        "bortle": 5
+      },
+      "lp2016": {
+        "ratio": 4.839,
+        "mpsas": 20.08,
+        "bortle": 5
+      },
+      "artificialGrowthPct": 48,
+      "totalSkyGrowthPct": 40
+    },
+    {
+      "slug": "yeongyang-darksky",
+      "name": "영양 수비 별빛캠핑장 (국제밤하늘공원 인근)",
+      "shortName": "영양 밤하늘",
+      "regionSlug": "gyeongbuk",
+      "regionKo": "경북",
+      "areaKo": "영양군 수비면",
+      "lat": 36.6956,
+      "lon": 129.2478,
+      "coordSource": "영양군·IDA 국제밤하늘보호공원",
+      "aliases": [
+        "영양 반딧불이",
+        "영양 국제밤하늘"
+      ],
+      "lp2025": {
+        "ratio": 0.752,
+        "mpsas": 21.39,
+        "bortle": 4
+      },
+      "lp2016": {
+        "ratio": 0.443,
+        "mpsas": 21.6,
+        "bortle": 4
+      },
+      "artificialGrowthPct": 70,
+      "totalSkyGrowthPct": 21
+    },
+    {
+      "slug": "jeju-gyorae",
+      "name": "제주 교래자연휴양림 야영장",
+      "shortName": "제주 교래",
+      "regionSlug": "jeju",
+      "regionKo": "제주",
+      "areaKo": "제주시 조천읍",
+      "lat": 33.4426,
+      "lon": 126.6626,
+      "coordSource": "제주특별자치도·OSM",
+      "aliases": [
+        "교래자연휴양림",
+        "제주 교래"
+      ],
+      "lp2025": {
+        "ratio": 5.233,
+        "mpsas": 20.01,
+        "bortle": 5
+      },
+      "lp2016": {
+        "ratio": 2.848,
+        "mpsas": 20.54,
+        "bortle": 4
+      },
+      "artificialGrowthPct": 84,
+      "totalSkyGrowthPct": 62
+    },
+    {
+      "slug": "sobaeksan-namcheon",
+      "name": "소백산 남천 야영장",
+      "shortName": "소백산 남천",
+      "regionSlug": "chungbuk",
+      "regionKo": "충북",
+      "areaKo": "단양군 영춘면",
+      "lat": 37.0439,
+      "lon": 128.5011,
+      "coordSource": "국립공원공단·OSM",
+      "aliases": [
+        "소백산 남천",
+        "남천야영장",
+        "남천 야영장"
+      ],
+      "lp2025": {
+        "ratio": 1.671,
+        "mpsas": 20.93,
+        "bortle": 4
+      },
+      "lp2016": {
+        "ratio": 0.832,
+        "mpsas": 21.34,
+        "bortle": 4
+      },
+      "artificialGrowthPct": 101,
+      "totalSkyGrowthPct": 46
+    },
+    {
+      "slug": "songnisan-hwayang",
+      "name": "속리산 화양동 야영장",
+      "shortName": "속리산 화양동",
+      "regionSlug": "chungbuk",
+      "regionKo": "충북",
+      "areaKo": "괴산군 청천면",
+      "lat": 36.6661,
+      "lon": 127.8264,
+      "coordSource": "국립공원공단·OSM",
+      "aliases": [
+        "화양동 야영장",
+        "속리산 화양동"
+      ],
+      "lp2025": {
+        "ratio": 2.248,
+        "mpsas": 20.72,
+        "bortle": 4
+      },
+      "lp2016": {
+        "ratio": 1.371,
+        "mpsas": 21.06,
+        "bortle": 4
+      },
+      "artificialGrowthPct": 64,
+      "totalSkyGrowthPct": 37
+    }
+  ]
+}
