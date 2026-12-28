@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Ribbon from "@/components/Ribbon";
 import { Breadcrumbs, GenRankLink } from "@/components/ui";
 import { getAppData } from "@/lib/data";
@@ -200,6 +201,11 @@ export default async function MethodPage() {
 
       <section className="prose section" aria-labelledby="copy">
         <h2 id="copy">상태별 안내 문구</h2>
+        <p className="links">
+          <Link href="/?state=empty#ledger">빈 결과 화면 확인</Link>
+          <Link href="/?state=slow">느린 응답 화면 확인</Link>
+          <Link href="/?state=error">API 오류 화면 확인</Link>
+        </p>
         <dl className="defs">
           {(Object.keys(messages) as (keyof typeof messages)[]).map((k) => (
             <div key={k}>

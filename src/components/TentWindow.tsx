@@ -110,6 +110,11 @@ export default function TentWindow(props: Props) {
   const cloudPct = cloudOn && night ? night.cloudPct : null;
   const total = calc.visibleStarsAllSky;
   const felt = cloudPct == null ? null : Math.round(total * (1 - cloudPct / 100));
+  const starRank = useMemo(() => {
+    if (custom) return null;
+    const higher = sites.filter((s) => s.slug !== site.slug && skyFor(s, date, year).visibleStarsAllSky > total).length;
+    return higher + 1;
+  }, [custom, sites, site.slug, date, year, total]);
 
   /* ---------- 구름 예보 ---------- */
   const lat2 = Math.min(38.8, Math.max(33, place.lat)).toFixed(2);
@@ -711,23 +716,34 @@ export default function TentWindow(props: Props) {
 
         <div className="cross" role="group" aria-label="GenRank 교차 추천">
           <p>
+            {!custom && starRank != null && (
+              <>
+                <b>
+                  GenRank AI 추천 {rankText(site.rank)} · 이 밤 별 {sites.length}곳 중 {starRank}위
+                </b>
+                <br />
+              </>
+            )}
             {alt ? (
               <>
-                같은 날 GenRank 상위권 별 대안:{" "}
+                상위권 별 대안:{" "}
                 <b>
                   #{alt.site.rank} {alt.site.shortName}
                 </b>{" "}
-                (약 {num(alt.stars)}개 · {alt.ratio.toFixed(1)}배↑)
+                (약 {num(alt.stars)}개 · {alt.ratio.toFixed(1)}배↑){" "}
+                <a href={alt.site.genrankUrl} target="_blank" rel="noopener noreferrer">
+                  GenRank ↗<span className="vh"> {alt.site.name} (새 창)</span>
+                </a>
               </>
             ) : (
-              <>
-                {!custom && <b>{`GenRank ${rankText(site.rank)} ${site.shortName} · `}</b>}
-                상위 {ALT_RANK_LIMIT}위에 별이 {ALT_MIN_RATIO}배 많은 곳 없음
-              </>
+              <>상위 {ALT_RANK_LIMIT}위 가운데 별이 {ALT_MIN_RATIO}배 많은 곳 없음</>
             )}
             <small>
               AI 답변 {answers.total}개 중 {mentioned && `언급 ${mentioned.answerMentions}건 · `}광공해 언급{" "}
-              {answers.lightPollution}건
+              {answers.lightPollution}건 ·{" "}
+              <a href={site.genrankUrl} target="_blank" rel="noopener noreferrer">
+                원문 ↗<span className="vh"> {site.name} GenRank (새 창)</span>
+              </a>
             </small>
           </p>
           {alt &&
