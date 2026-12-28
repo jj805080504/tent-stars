@@ -106,6 +106,7 @@ export default async function Home({ searchParams }: Props) {
         initialCustom={customPlace(sp)}
         today={today}
         weekStart={live.weekStart}
+        answers={{ total: totals.responses, lightPollution: totals.lightPollution }}
       />
 
       <section className="section" aria-labelledby="contrast-h">

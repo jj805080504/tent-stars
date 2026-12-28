@@ -37,6 +37,9 @@ registerHooks({
 const sky = await import("@/lib/sky");
 const nights = await import("@/lib/nights");
 const lp = await import("@/lib/light-pollution");
+const { getReservationInfo } = await import("@/lib/reservations");
+const { buildCampingIcs, reminderAhead } = await import("@/lib/calendar-ics");
+const { findRankedAlternative } = await import("@/lib/alternatives");
 const { buildSnapshot, cleanApiKey, latestWeek } = await import("../src/lib/genrank-normalize.mjs");
 const { campsites } = JSON.parse(readFileSync(new URL("data/campsites.json", SRC), "utf8"));
 
@@ -191,4 +194,55 @@ test("GenRank 집계: 상호 속 '별빛·달빛'은 언급이 아니다", () =>
   assert.equal(snap.sites["jaraseom-camping"].rankDelta, 1);
   assert.equal(cleanApiKey('\uFEFF"Bearer abc"'), "abc");
   assert.equal(latestWeek({ runs: [{ status: "running", week_start: "2027-01-03" }, { status: "completed", week_start: "2026-12-27" }] }), "2026-12-27");
+});
+
+test("예약 링크: 캠핑장 32곳 모두 https 주소와 한글 이름표", () => {
+  assert.equal(campsites.length, 32);
+  for (const c of campsites) {
+    const { url, label } = getReservationInfo(c);
+    assert.equal(new URL(url).protocol, "https:", c.slug);
+    assert.match(label, /[가-힣]/, c.slug);
+    // 국립공원·서울 시설이 일반 검색으로 새지 않는다
+    const expected = c.coordSource.includes("국립공원") ? "reservation.knps.or.kr"
+      : c.regionSlug === "seoul" ? "yeyak.seoul.go.kr" : "www.gocamping.or.kr";
+    assert.equal(new URL(url).host, expected, c.slug);
+  }
+  const search = new URL(getReservationInfo(site("yeongyang-darksky")).url).searchParams.get("searchKrwd");
+  assert.equal(search, "영양 수비 별빛캠핑장");
+});
+
+test("캘린더 .ics: 22:00~23:30 KST, 3일 전 알림, 되돌아오는 링크", () => {
+  const ics = buildCampingIcs(
+    { slug: "byeonsan-gosapo", siteName: "변산반도 고사포 야영장", date: "2027-01-02", stars: 1986, moonPhase: "그믐달, 밝기 30%", rank: 2, weekStart: TODAY },
+    new Date("2026-12-29T00:00:00Z"),
+  );
+  assert.ok(ics.startsWith("BEGIN:VCALENDAR\r\n") && ics.endsWith("END:VCALENDAR\r\n"));
+  for (const line of ics.split("\r\n")) assert.ok(Buffer.byteLength(line) <= 75, line);
+  const lines = ics.replace(/\r\n /g, "").split("\r\n");
+  assert.ok(lines.includes("DTSTART:20270102T130000Z"));
+  assert.ok(lines.includes("DTEND:20270102T143000Z"));
+  assert.ok(lines.indexOf("BEGIN:VALARM") < lines.indexOf("TRIGGER:-P3D"));
+  assert.ok(lines.indexOf("TRIGGER:-P3D") < lines.indexOf("END:VALARM"));
+  assert.ok(lines.includes("SUMMARY:[별 보기] 변산반도 고사포 야영장 (약 1\\,986개)"));
+  const description = lines.find((l) => l.startsWith("DESCRIPTION:"));
+  assert.ok(description.includes("https://tent-stars.vercel.app/?site=byeonsan-gosapo&date=2027-01-02"));
+  assert.ok(description.includes("GenRank 캠핑장 순위 #2"));
+  assert.equal(reminderAhead("2027-01-02", new Date("2026-12-29T00:00:00Z")), true);
+  assert.equal(reminderAhead("2027-01-02", new Date("2026-12-31T00:00:00Z")), false);
+});
+
+test("GenRank 교차 추천: 순위가 바뀌면 대안도 바뀐다", () => {
+  const date = "2027-01-02";
+  const pool = ["yeongok-solhyanggi", "byeonsan-gosapo", "jirisan-dalgung"].map((slug, i) => ({ ...site(slug), rank: i + 1 }));
+  const current = {
+    slug: "yeongok-solhyanggi",
+    mpsas: site("yeongok-solhyanggi").lp2025.mpsas,
+    stars: night("yeongok-solhyanggi", date).visibleStarsAllSky,
+  };
+  const pick = (sites) => findRankedAlternative(sites, current, date, 2025);
+  assert.equal(pick(pool).site.slug, "byeonsan-gosapo");
+  assert.ok(pick(pool).ratio >= 1.35);
+  const swapped = pool.map((s) => ({ ...s, rank: { 1: 1, 2: 3, 3: 2 }[s.rank] }));
+  assert.equal(pick(swapped).site.slug, "jirisan-dalgung");
+  assert.equal(pick(pool.map((s) => ({ ...s, rank: s.rank + 30 }))), null);
 });

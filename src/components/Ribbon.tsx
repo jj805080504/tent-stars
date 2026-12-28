@@ -20,7 +20,7 @@ export default function Ribbon({ live, preview }: { live: LiveGenRank; preview?:
   return (
     <div className="ribbon">
       <p>
-        <b>{weekLabel(live)}</b> · {kst(live.checkedAt)} 확인 ·{" "}
+        <b>출처: GenRank.com</b> · {weekLabel(live)} · {kst(live.checkedAt)} 확인 ·{" "}
         <GenRankLink href={genrankCategoryUrl()} about="캠핑장 순위" />
       </p>
       {state && (

@@ -509,6 +509,24 @@ select {
 .actions .strong {
   grid-column: 1 / -1;
 }
+.cross {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 4px 4px 10px;
+  border: 1.5px dashed var(--seam);
+  background: var(--paper);
+  font-size: var(--text-s);
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+}
+.cross p {
+  flex: 1;
+  min-inline-size: 0;
+}
+.cross .btn {
+  flex: none;
+}
 .notice,
 .saved,
 .empty {
@@ -903,18 +921,31 @@ code {
   .count strong {
     font-size: 1.85rem;
   }
+  .actions {
+    grid-template-columns: repeat(4, auto);
+    gap: 6px;
+  }
+  .actions .btn {
+    padding-inline: 6px;
+  }
 }
 @media (min-width: 960px) and (pointer: fine) {
   .hem .btn,
   .hem .seg,
-  .hem .place select,
-  .hem .coords summary,
-  .hem .range {
-    min-block-size: 34px;
-    block-size: auto;
+  .hem .place-row select,
+  .hem .coords summary {
+    min-block-size: 30px;
+    padding-block: 4px;
   }
   .hem .range {
-    block-size: 32px;
+    block-size: 28px;
+  }
+  /* 1280×720 에서 예약 단추까지 한 화면에 들어오도록 줄 사이를 좁힌다 */
+  .hem {
+    padding-block: 8px;
+  }
+  .hem > * + * {
+    margin-block-start: 4px;
   }
 }
 

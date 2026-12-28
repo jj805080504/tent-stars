@@ -46,11 +46,11 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           {children}
         </main>
         <footer className="site-foot">
+          <p>
+            <a href="https://www.genrank.com">출처: GenRank.com</a> (캠핑장 순위·AI 답변)
+          </p>
           <p>별 개수는 {STAR_CAVEAT}으로 계산한 어림값입니다.</p>
           <ul>
-            <li>
-              캠핑장 순위·AI 답변 <a href="https://www.genrank.com">GenRank.com</a>
-            </li>
             <li>
               밤하늘 밝기 <a href="https://djlorenz.github.io/astronomy/lp/">{LP_CREDIT}</a>
             </li>

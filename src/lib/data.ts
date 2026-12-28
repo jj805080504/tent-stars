@@ -5,6 +5,7 @@ import { getLiveGenRankData, type LiveGenRank } from "@/lib/genrank";
 import type { QuestionSummary, SiteRanking, StarQuote } from "@/lib/genrank-normalize.mjs";
 import { genrankCategoryUrl, genrankEntityUrl } from "@/lib/genrank-urls";
 import { findContrastNights, skyFor, todayKst } from "@/lib/nights";
+import { getReservationInfo } from "@/lib/reservations";
 import { getNextSaturdayKst, type SkyCalculation } from "@/lib/sky";
 import type { TentSite } from "@/lib/types";
 
@@ -130,13 +131,7 @@ export function toTentSite(c: EnrichedCampsite): TentSite {
     rank: c.genrankRank,
     rankDelta: c.rankDelta,
     genrankUrl: c.genrankUrl,
+    answerMentions: c.answerMentions,
+    reservation: getReservationInfo(c),
   };
-}
-
-export function distanceKm(a: { lat: number; lon: number }, b: { lat: number; lon: number }): number {
-  const rad = Math.PI / 180;
-  const h =
-    Math.sin(((b.lat - a.lat) * rad) / 2) ** 2 +
-    Math.cos(a.lat * rad) * Math.cos(b.lat * rad) * Math.sin(((b.lon - a.lon) * rad) / 2) ** 2;
-  return Math.round(2 * 6371 * Math.asin(Math.sqrt(h)));
 }

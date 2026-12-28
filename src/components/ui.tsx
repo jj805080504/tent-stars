@@ -15,7 +15,7 @@ export function GenRankLink({ href, about, children = "GenRank ↗" }: { href: s
 }
 
 export const weekLabel = (live: LiveGenRank) =>
-  `${live.source === "live" ? "GenRank 실시간 연동" : "GenRank 저장 스냅샷"} · ${live.weekStart} 주간`;
+  `${live.source === "live" ? "실시간 연동" : "저장 스냅샷"} · ${live.weekStart} 주간`;
 
 export function JsonLd({ data }: { data: object }) {
   return (

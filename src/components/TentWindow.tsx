@@ -1,9 +1,14 @@
 "use client";
 
+import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent, type PointerEvent } from "react";
+import { ALT_MIN_RATIO, ALT_RANK_LIMIT, findRankedAlternative } from "@/lib/alternatives";
+import { downloadCampingIcs, reminderAhead } from "@/lib/calendar-ics";
+import { distanceKm } from "@/lib/distance";
 import { azName, num, rankChange, signed } from "@/lib/format";
-import { messages, STAR_CAVEAT } from "@/lib/messages";
+import { messages } from "@/lib/messages";
 import { formatDateKo, nextMoonlessSaturday, pickDarkest, pickFullMoon, skyFor } from "@/lib/nights";
+import { GOCAMPING_HOME } from "@/lib/reservations";
 import { BRASS, CANVAS, CANVAS_DEEP, INK, ROPE_RED, SEAM, paintFabric, paintMoon, paintSky, stitch } from "@/lib/sky-paint";
 import { getUpcomingDates, projectSkyWindow } from "@/lib/sky";
 import { apertureEdge, aperturePath, countInAperture, openFromPullY, pullY, TENT } from "@/lib/tent-geometry";
@@ -18,6 +23,8 @@ interface Props {
   initialCustom?: CustomPlace | null;
   today: string;
   weekStart: string;
+  /** 이번 주 GenRank AI 답변 수와 그중 광공해를 언급한 수 */
+  answers: { total: number; lightPollution: number };
   /** 캠핑장 상세: 이 캠핑장으로 고정 */
   locked?: boolean;
 }
@@ -40,7 +47,7 @@ const norm = (az: number) => ((az % 360) + 360) % 360;
 const rankText = (r: number | null) => (r == null ? "80위 밖" : `#${r}`);
 
 export default function TentWindow(props: Props) {
-  const { sites, today, weekStart, locked = false } = props;
+  const { sites, today, weekStart, answers, locked = false } = props;
   const [siteSlug, setSiteSlug] = useState(props.initialSite);
   const [custom, setCustom] = useState<CustomPlace | null>(props.initialCustom ?? null);
   const dates = useMemo(() => getUpcomingDates(today, 30), [today]);
@@ -432,7 +439,7 @@ export default function TentWindow(props: Props) {
       if (next) localStorage.setItem(SAVE_KEY, JSON.stringify(next));
       else localStorage.removeItem(SAVE_KEY);
     } catch {
-      setNotice("이 브라우저에서는 찜을 저장할 수 없습니다. 링크 복사로 보관해 주세요.");
+      setNotice("이 브라우저에서는 찜을 저장할 수 없습니다. 가족에게 공유로 링크를 보관해 주세요.");
     }
   };
 
@@ -460,22 +467,75 @@ export default function TentWindow(props: Props) {
       );
       setNotice("그날 밤 별표를 PNG로 저장했습니다.");
     } catch {
-      setNotice("이 브라우저에서 PNG를 만들지 못했습니다. 화면 캡처나 링크 복사를 이용해 주세요.");
+      setNotice("이 브라우저에서 PNG를 만들지 못했습니다. 화면 캡처나 가족에게 공유를 이용해 주세요.");
     }
   };
-  const copyLink = async () => {
-    const url = `${window.location.origin}/?${query}`;
+
+  /* ---------- 캘린더 · 공유 ---------- */
+  // 앞으로 갈 밤의 계획이므로 2016년 보기에서도 지금(2025) 밤하늘 밝기로 센 개수를 쓴다
+  const planStars = () => (year === 2025 ? total : skyFor(place, date).visibleStarsAllSky);
+  const saveIcs = () => {
     try {
-      await navigator.clipboard.writeText(url);
-      setNotice("이 밤 링크를 복사했습니다.");
+      downloadCampingIcs({
+        slug: custom ? null : site.slug,
+        coords: custom ?? undefined,
+        siteName: place.name,
+        date,
+        stars: planStars(),
+        moonPhase: `${moon.phaseNameKo}, 밝기 ${moon.illuminationPct}%`,
+        rank: custom ? null : site.rank,
+        weekStart,
+      });
+      setNotice(
+        reminderAhead(date)
+          ? "캘린더 일정(.ics)을 저장했습니다. 출발 3일 전 구름·순위 확인 알림이 포함됩니다."
+          : "캘린더 일정(.ics)을 저장했습니다. 3일 안의 밤이라 3일 전 알림 시각은 이미 지났습니다.",
+      );
     } catch {
+      setNotice("이 브라우저에서 캘린더 파일을 만들지 못했습니다. 가족에게 공유로 링크를 보관해 주세요.");
+    }
+  };
+  const share = async () => {
+    const url = `${window.location.origin}/?${query.replace("year=2016", "year=2025")}`;
+    const text = `📅 ${formatDateKo(date)} 밤 22시 · ${place.name} · 별 약 ${num(planStars())}개`;
+    if (typeof navigator.share === "function") {
       try {
-        await navigator.share({ title: `${place.name} ${formatDateKo(date)} 밤`, url });
+        await navigator.share({ title: `${place.name} 별 보기`, text, url });
+        return;
       } catch (e) {
-        if (!(e instanceof DOMException && e.name === "AbortError")) setNotice(`복사하지 못했습니다. 주소: ${url}`);
+        if (e instanceof DOMException && e.name === "AbortError") return;
       }
     }
+    try {
+      await navigator.clipboard.writeText(`${text} · ${url}`);
+      setNotice("공유 문구와 링크를 복사했습니다.");
+    } catch {
+      setNotice(`복사하지 못했습니다. 주소: ${url}`);
+    }
   };
+
+  /* ---------- 예약 · GenRank 교차 추천 ---------- */
+  const reservation = useMemo(() => {
+    if (!custom) return { ...site.reservation, about: site.name };
+    if (!custom.inKoreaBounds) return { url: GOCAMPING_HOME, label: "고캠핑에서 캠핑장 찾기 ↗", about: "" };
+    const near = [...sites].sort((a, b) => distanceKm(custom, a) - distanceKm(custom, b))[0];
+    return { url: near.reservation.url, label: `가까운 ${near.shortName} · ${near.reservation.label}`, about: "" };
+  }, [custom, site, sites]);
+  const alt = useMemo(
+    () =>
+      findRankedAlternative(
+        sites,
+        {
+          slug: custom ? null : site.slug,
+          mpsas: (year === 2016 ? place.lp2016 : place.lp2025).mpsas,
+          stars: total,
+        },
+        date,
+        year,
+      ),
+    [sites, custom, site.slug, place, total, date, year],
+  );
+  const mentioned = alt?.site ?? (custom ? null : site);
 
   /* ---------- 문구 ---------- */
   const cloudLine = !cloudOn
@@ -649,6 +709,48 @@ export default function TentWindow(props: Props) {
             : "22시에는 달이 지평선 아래"}
         </p>
 
+        <div className="cross" role="group" aria-label="GenRank 교차 추천">
+          <p>
+            {alt ? (
+              <>
+                같은 날 GenRank 상위권 별 대안:{" "}
+                <b>
+                  #{alt.site.rank} {alt.site.shortName}
+                </b>{" "}
+                (약 {num(alt.stars)}개 · {alt.ratio.toFixed(1)}배↑)
+              </>
+            ) : (
+              <>
+                {!custom && <b>{`GenRank ${rankText(site.rank)} ${site.shortName} · `}</b>}
+                상위 {ALT_RANK_LIMIT}위에 별이 {ALT_MIN_RATIO}배 많은 곳 없음
+              </>
+            )}
+            <small>
+              AI 답변 {answers.total}개 중 {mentioned && `언급 ${mentioned.answerMentions}건 · `}광공해 언급{" "}
+              {answers.lightPollution}건
+            </small>
+          </p>
+          {alt &&
+            (locked ? (
+              <a className="btn" href={`/?site=${alt.site.slug}&date=${date}#tent`}>
+                바꿔 열기
+              </a>
+            ) : (
+              <button
+                type="button"
+                className="btn"
+                onClick={() => {
+                  touched.current = true;
+                  setCustom(null);
+                  setNotice(null);
+                  setSiteSlug(alt.site.slug);
+                }}
+              >
+                바꿔 열기
+              </button>
+            ))}
+        </div>
+
         <div className="chips" role="group" aria-label="날짜 바로가기">
           <button type="button" className="btn" onClick={() => pickDate(shortcuts.saturday)}>
             이번 주 토요일
@@ -713,14 +815,21 @@ export default function TentWindow(props: Props) {
         )}
 
         <div className="actions">
-          <button type="button" className="btn strong" onClick={toggleSave} disabled={Boolean(custom)} aria-pressed={isSaved}>
-            {isSaved ? "찜 해제" : "이 캠핑장 찜해두기"}
+          <a className="btn strong" href={reservation.url} target="_blank" rel="noopener noreferrer">
+            {reservation.label}
+            <span className="vh"> {reservation.about} (새 창)</span>
+          </a>
+          <button type="button" className="btn" onClick={saveIcs}>
+            캘린더 .ics 저장
+          </button>
+          <button type="button" className="btn" onClick={() => void share()}>
+            가족에게 공유
           </button>
           <button type="button" className="btn" onClick={() => void savePng()}>
-            그날 밤 별표 PNG 저장
+            별표 PNG 저장
           </button>
-          <button type="button" className="btn" onClick={() => void copyLink()}>
-            이 밤 링크 복사
+          <button type="button" className="btn" onClick={toggleSave} disabled={Boolean(custom)} aria-pressed={isSaved}>
+            {isSaved ? "찜 해제" : "찜해두기"}
           </button>
         </div>
 
@@ -751,7 +860,9 @@ export default function TentWindow(props: Props) {
             </>
           )}
         </p>
-        <p className="caveat">{STAR_CAVEAT}</p>
+        <p className="caveat">
+          출처: GenRank.com · <Link href="/method">계산 기준·한계 보기</Link>
+        </p>
         <p className="vh" role="status">
           {announce}
         </p>

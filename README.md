@@ -2,153 +2,63 @@
 
 > **아이에게 별을 보여 주려고 주말 캠핑장 예약 버튼을 누르기 직전인 부모가 그날 밤 22시에 보일 별을 미리 세어 보고, 도착한 밤 22시에는 같은 창을 하늘에 맞춰 별을 찾으며, 달·구름·GenRank 순위가 바뀌는 다음 주에 다시 엽니다.**
 
-- **배포 주소**: https://tent-stars.vercel.app
-- **GenRank 기준 부문**: [캠핑장 및 글램핑 (`places-campsites`)](https://www.genrank.com/ko-kr/c/places-campsites) · 실시간 API v2 연동 (`2026-12-27` 주간 기준, `previous_week: 2026-12-20`)
-- **검증된 핵심 발견**:
-  - **보름달 뜬 지리산 달궁 (`2027-01-22 22:00 KST`, 달 고도 51.6° · 밝기 100%)**: 천정 밝기 `21.00 → 18.79 mpsas`, 맨눈 별 **약 382개**
-  - **달 없는 연곡해변 솔향기 (`2027-01-07 22:00 KST`, GenRank `#1`, 달 지평선 아래)**: 천정 밝기 `19.85 mpsas`, 맨눈 별 **약 991개** — **더 어두운 산간 캠핑장이라도 보름달 밤에는 달 없는 바닷가 캠핑장보다 별이 2.6배 적게 보입니다.**
-  - **10년 사이 사라진 별 (2016 → 2025)**: 자라섬 캠핑장(GenRank `#3`)은 인공 밤빛 `+70%` 증가로 맨눈 별 **약 1,366개 → 약 955개(사라진 별 약 411개)**, AI가 `"별 보기 체험"`으로 추천한 가평 산바라기 캠핑장은 **약 1,467개 → 약 1,111개(사라진 별 약 356개)**.
-  - **GenRank 실시간 AI 답변 대조 (`2026-12-27` 주간)**: 전국 캠핑장 질문 7개 · AI 모델 6개 · 답변 42개 중 실제 밤하늘·별 언급은 **4개**(상호 속 `'별빛·달빛'` 제외), 광공해 수치 언급은 **0개**, 달빛·월령 언급은 **0개**, 날씨 언급은 **3개**.
+- **배포 주소**: https://tent-stars.vercel.app · **출처: GenRank.com** ([캠핑장 및 글램핑 `places-campsites`](https://www.genrank.com/ko-kr/c/places-campsites), `2026-12-27` 주간 실시간 연동)
+- **핵심 발견**: 보름달 지리산 달궁(`2027-01-22 22시`, `약 382개`)보다 달 없는 연곡해변(`2027-01-07 22시`, GenRank `#1`, `약 991개`)에서 별이 **2.6배** 더 보입니다. 자라섬(`#3`)은 2016→2025 인공 밤빛 `+70%`로 **약 411개**가 사라졌고, GenRank AI 답변 42건 중 별 언급은 4건·광공해 0건·달빛 0건이었습니다.
 
----
-
-## 1. 첫 화면 경험 — 순위표가 아닌 면 텐트 지퍼 창
-
-대시보드·지도·AI 챗봇을 피하고, 실제 면 텐트 입구에 인쇄 성도를 겹친 **단일 상호작용 창**을 첫 화면에 놓았습니다.
-
-| 모바일 첫 화면 (`375×812`, 지퍼 35%) | 지퍼 100% 개방 (`375×812`) | 보름달 지리산 vs 달 없는 연곡 (`1280×720`) |
-| :---: | :---: | :---: |
-| ![모바일 첫 화면 375px](docs/screenshots/mobile-375-initial.png) | ![모바일 지퍼 100% 375px](docs/screenshots/mobile-375-open100.png) | ![보름달 지리산 달궁 1280px](docs/screenshots/desktop-1280-fullmoon-jirisan.png) |
-
-1. **0초부터 35% 열린 황동 지퍼**: 설명을 읽지 않아도 첫 화면에서 밤하늘과 별 개수가 바로 보입니다. 지퍼 손잡이를 끌어올리거나 하단 슬라이더·방향키로 `0% → 100%` 열면 텐트 창 안에 들어오는 별 개수가 실시간으로 올라갑니다(`약 50개 → 약 236개`).
-2. **2016 ↔ 2025 사라진 별 점선 원(`○`)**: 2025년 화면에서는 10년 사이 인공 밤빛으로 지워진 별을 빈 점선 원으로 표시하고, `2016년`을 누르면 원래 별로 복원됩니다.
-3. **실시간 구름 트레이싱지 빗금 & 달 위상**: Open-Meteo 7일 예보 구름량이 `15%` 이상이면 트레이싱지 사선 빗금을 얹고, 달이 떠 있는 밤에는 붉은 로프색 달 위상 원과 `월출·월몰` 시각을 함께 표시합니다.
-4. **방위 회전 · 내 위치 전국 격자 · 「그날 밤 별표」 PNG**: 창 안을 좌우로 끌어 동·남·서·북을 둘러보거나 `[하늘에 비춰보기]` 나침반을 켤 수 있고, `[내 위치]`·좌표 입력으로 대한민국 어디서나 1ms 안에 위성 광공해 격자를 계산합니다. `[그날 밤 별표 PNG 저장]`으로 `1080×1350` 인쇄 성도 포스터를 내려받고, `[이 캠핑장 찜해두기]`로 다음 주 GenRank 순위와 다음 달 없는 토요일 별 개수를 비교합니다.
-
-![그날 밤 별표 PNG 포스터](docs/screenshots/poster-1080x1350-yeongok.png)
-
----
-
-## 2. GenRank.com API v2 실시간 연동 & 데이터 결합
-
-스냅샷에만 의존하지 않고 서버에서 **`cachedByRun` 패턴으로 실시간 GenRank API v2를 직접 조회**하며, 장애·타임아웃 시에만 커밋된 직전 주간 스냅샷으로 안전하게 폴백합니다(`src/lib/genrank.ts`).
-
-### 사용 엔드포인트
-- `GET https://www.genrank.com/api/v2/runs?language=ko` — 최신 완료 주차(`week_start`) 감지 (15분 캐시, 5초 타임아웃, `429 Retry-After` 백오프)
-- `GET https://www.genrank.com/api/v2/categories/places-campsites/rankings?language=ko&limit=80` — 상위 80개 캠핑장 실시간 순위·점수·전주 순위(`previous_rank`)
-- `GET https://www.genrank.com/api/v2/questions/results?language=ko&slugs=travel-parks-best-general-2,campsites-best-general,campsites-best-general-2,campsites-best-general-3,campsites-best-general-4,campsites-best-general-5,campsites-best-general-6` — 전국 캠핑장 7개 질문 · 6개 AI 모델 답변 일괄 조회
-
-### 실시간 검증 응답 (`GET /api/freshness`)
-```json
-{
-  "ok": true,
-  "source": "live",
-  "weekStart": "2026-12-27",
-  "previousWeek": "2026-12-20",
-  "snapshotWeek": "2026-12-27",
-  "isUpToDate": true,
-  "campsiteCount": 32,
-  "liveRankedCount": 24,
-  "totalQuestions": 7,
-  "totalResponses": 42
-}
-```
-
-### 인라인 GenRank 원문 링크 규칙 (`src/lib/genrank-urls.ts`)
-- 부문: `https://www.genrank.com/ko-kr/c/places-campsites`
-- 캠핑장 각 행·상세: `https://www.genrank.com/ko-kr/e/{slug}`
-- 질문·AI 원문 인용 각 항목: `https://www.genrank.com/ko-kr/q/{slug}`
-- 모든 페이지 상단 리본과 표 각 행에 `week_start`와 함께 클릭 가능한 `GenRank ↗` 원문 링크를 직접 달았습니다.
-
-### 결합한 외부 과학 데이터
-1. **밤하늘 밝기 모델**: David Lorenz (2025) Light Pollution Atlas — **NASA/NOAA VIIRS DNB Annual v2 위성 관측 기반 천정 밤하늘 밝기 모델(750m 격자)** (`2016` & `2025` 대한민국 전역을 `src/data/korea-lp-grid.json`에 압축 내장). 인공 밤빛 비율(`ratio`)과 전체 하늘 밝기(`1 + ratio`)를 엄격히 구분하며, VIIRS의 청색 LED 미감지 한계를 `/method`에 명시했습니다.
-2. **별·별자리 목록**: Hipparcos / Yale Bright Star 기반 `7,906`개 항성(`mag <= 6.5`, `src/data/stars-65.json`) + 한국어 32개 IAU 별자리(`src/data/constellations.json`).
-3. **천문 계산 엔진 (`src/lib/sky.ts`)**: Jean Meeus 태양·달 궤도 계산, KST 월출·월몰 스캐너, Krisciunas-Schaefer (1991) 달빛 산란 밝기 합산, Schaefer/Crumey 맨눈 한계등급(NELM). 모든 개수는 **맑은 하늘·고도 10° 이상·암순응 맨눈·캠핑장 직접 조명 없음 가정**의 `약 N개`로 표기합니다.
-4. **실시간 구름 예보 (`src/lib/weather.ts`, `/api/cloud`)**: Open-Meteo 7일 시간별 운량·기온(좌표 소수 둘째 자리 반올림, 실패·7일 초과 시 구름 빗금만 생략).
-
----
-
-## 3. 디자인 시스템 & 6종 모바일 검증
-
-AI 특유의 어두운 네온 그라데이션·유리 효과·카드 격자를 배제하고 **광목 면 텐트 원단 위의 인쇄 성도** 팔레트로 설계했습니다. 하늘색은 `effectiveMpsas`에서 단색 hex(`#10161C → #6B6A5E`) 하나만 계산합니다.
-
-### 디자인 토큰 (`src/styles/tokens.css`)
-```css
-:root {
-  --canvas: #d9cdb4;
-  --canvas-deep: #cbbba0;
-  --paper: #ede5d4;
-  --ink: #23282b;
-  --ink-muted: #4c5254;
-  --seam: #a8977a;
-  --brass: #b08a3e;
-  --brass-ink: #6d5218;
-  --rope-red: #b5392b;
-  --rope-red-ink: #962c20;
-  --serif: var(--font-serif-kr), "Apple SD Gothic Neo", serif;
-  --sans: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
-}
-```
-
-### 모바일 반응형 & 접근성 코드 발췌 (`src/styles/responsive.css`)
-```css
-@media (max-width: 699.98px) {
-  .stack, .stack tbody, .stack tr, .stack th, .stack td { display: block; }
-  .stack thead { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); }
-  .stack tbody tr { padding: 10px 12px; background: var(--paper); border: 1.5px solid var(--ink); }
-  .stack td.n::before { content: attr(data-label); grid-row: 1 / span 2; color: var(--ink-muted); text-align: start; }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .zip-nudge { animation: zip-nudge 1s ease-in-out 0.4s 1; }
-}
-```
-- 네이티브 `<input type="range">` 기반 지퍼·날짜 슬라이더(`Tab` + `ArrowRight` 키보드 조작 및 `aria-valuetext` 검증, `44px` 모바일 터치 타깃, `touch-action: pan-y`로 세로 스크롤 보존).
-
-### 6종 모바일 폭 실측 결과 (`docs/phone-check.md`)
-| 경로 | 320px | 360px | 375px | 390px | 412px | 430px | 가로 넘침 |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `/` | 0px | 0px | 0px | 0px | 0px | 0px | **통과** |
-| `/campsites/jaraseom-camping` | 0px | — | 0px | — | — | — | **통과** |
-| `/regions/gangwon` | 0px | — | 0px | — | — | — | **통과** |
-| `/questions/campsites-best-general-2` | 0px | — | 0px | — | — | — | **통과** |
-| `/method` | 0px | — | 0px | — | — | — | **통과** |
-
-- `375×812` 첫 화면(`y <= 812`) 안에 헤더·제목·텐트 창·별 개수·지퍼 슬라이더·캠핑장 선택·내 위치·날짜 슬라이더·`2016년/2025년` 전환 버튼이 스크롤 없이 모두 들어옵니다.
-
----
-
-## 4. 51개 고유 SEO 페이지 & 검색 노출 (`docs/pages-report.md`)
-
-- `/` — `WebApplication` + `Dataset` JSON-LD, 공유 쿼리(`?site=&date=`)별 동적 OG 대응
-- `/campsites/[slug]` (`32`개 SSG/ISR, `revalidate = 900`) — 캠핑장별 고유 첫 문장·제목·설명·`/api/og?type=campsite&slug=...`·14박 달/별 표·`BreadcrumbList` JSON-LD
-- `/regions/[slug]` (`10`개 권역 SSG/ISR) — 강원·경기·서울·충남·충북·전북·전남·경북·경남·제주별 어두움 순위와 GenRank 순위 대조
-- `/questions/[slug]` (`7`개 전국 질문 SSG/ISR) — 모델별 별·광공해·달·날씨 언급 여부 감사표와 `GenRank 원문 ↗`
-- `/method` — 공식·위성 한계·예외 상태 문구 공개
-- `/api/og` (`1200×630` 동적 PNG), `/sitemap.xml` (51개 URL), `/robots.txt` (`/*?lat=*`, `/*?state=*` 크롤링 제외)
-
-![동적 OG 카드 1200x630](docs/screenshots/og-1200x630-jaraseom.png)
-
----
-
-## 5. 예외 상태·테스트·실행 방법
-
-- **예외 상태 미리보기 지원 (`src/lib/messages.ts`)**:
-  - `/?state=empty` — `"선택한 조건에 맞는 캠핑장이 없습니다. 필터를 '전체 32곳'으로 되돌리거나 원하는 좌표를 직접 입력해 보세요."`
-  - `/?state=slow` — `"GenRank.com 실시간 응답이 지연되어 직전 주간 측정 스냅샷으로 먼저 열었습니다. 측정 주차와 원문 링크는 그대로 검증할 수 있습니다."`
-  - `/?state=error` — `"실시간 순위를 잠시 불러오지 못했습니다. 천문 계산과 위성 광공해 지도는 기기 안에서 정상 작동합니다."`
-  - 구름 예보 불가·위치 권한 거부·기기 나침반 미지원·국내 격자 밖 좌표 모두 화면을 깨뜨리지 않고 안내 문구만 표시합니다.
-- **자동 검증**:
-  - `npm test` (`tests/sky.test.mjs`) — **11/11 통과** (달 위상, 삭·망 시각, 시리우스·북극성 위치, 보름달 지리산 vs 달 없는 연곡 대비, 2016→2025 사라진 별, 위성 격자, 상호 오탐 방지)
-  - `npm run build` — **58개 경로 오류 0건**, 콘솔·페이지 오류 **0건**
-  - `.github/workflows/week.yml` — 매주 일요일 18:00 UTC 자동 스냅샷 동기화
-
-### 로컬 실행
+## 1. 실행 방법 (로컬 실행)
 ```bash
+git clone https://github.com/jj805080504/tent-stars.git
+cd tent-stars
 npm install
-# .env.local 에 GENRANK_API_KEY=... 와 NEXT_PUBLIC_SITE_URL=http://localhost:3000 설정
-npm run sync:week
-npm test
-npm run build
-npm run start
+# .env.local 생성 (키 값은 저장소에 커밋하지 않음)
+# GENRANK_API_KEY=<GenRank_API_v2_Key>
+# NEXT_PUBLIC_SITE_URL=http://localhost:3000
+npm run sync:week   # 선택: src/data/genrank-snapshot.json 최신 주간 동기화
+npm test            # 천문·광공해·예약·캘린더·GenRank 대안 추천 14/14 테스트
+npm run build && npm run start
 ```
+*(Node.js 22+ 권장. `.env.local`이 없어도 커밋된 직전 주간 스냅샷과 내장 위성 격자로 로컬 실행 가능합니다.)*
+
+## 2. 사용 GenRank.com API v2 경로 및 실시간 연동 (`src/lib/genrank.ts`)
+- `GET https://www.genrank.com/api/v2/runs?language=ko` — 최신 완료 주차(`week_start`) 확인 (`cachedByRun`, 15분 캐시, `429 Retry-After` 백오프)
+- `GET https://www.genrank.com/api/v2/categories/places-campsites/rankings?language=ko&limit=80` — 상위 80개 캠핑장 실시간 순위·점수·전주 순위
+- `GET https://www.genrank.com/api/v2/questions/results?language=ko&slugs=travel-parks-best-general-2,campsites-best-general,campsites-best-general-2,campsites-best-general-3,campsites-best-general-4,campsites-best-general-5,campsites-best-general-6` — 전국 질문 7개 · AI 모델 6개 답변 일괄 조회
+- **실시간 검증 (`/api/freshness`)**: `{"ok":true,"source":"live","weekStart":"2026-12-27","campsiteCount":32,"liveRankedCount":24,"totalQuestions":7,"totalResponses":42}` (서울 `icn1` 리전, 캐시 적중 `46ms`)
+- **핵심 결과 결합 (`src/lib/alternatives.ts`)**: 실시간 GenRank 상위 30위 순위와 그날 밤 천문 계산을 직접 교차해, 텐트 창 안에서 **`같은 날 GenRank 상위권 별 대안`**(`예: #2 변산반도 고사포 · 2.0배↑ [바꿔 열기]`)과 AI 언급 건수를 즉시 산출합니다. 모든 캠핑장·질문 행에 `/ko-kr/c/`, `/e/`, `/q/` 원문 링크와 `출처: GenRank.com`을 표시합니다.
+
+## 3. 결과 뒤 바로 이어지는 행동 (`src/components/TentWindow.tsx`)
+1. **실제 예약 바로가기 ↗** (`src/lib/reservations.ts`): 국립공원(`reservation.knps.or.kr`), 서울시(`yeyak.seoul.go.kr`), 고캠핑(`gocamping.or.kr`) 32곳 전체 공식 예약 연결
+2. **캘린더 `.ics` 저장** (`src/lib/calendar-ics.ts`): 해당 날짜 22시 별 보기 일정 + **출발 3일 전 구름·GenRank 순위 재확인 알람(`TRIGGER:-P3D`)** 포함
+3. **가족에게 공유 · `1080×1350` 별표 PNG 저장 · 캠핑장 찜해두기**: Web Share/카톡 문구 복사, 인쇄 성도 PNG 다운로드, `localStorage` 주간 순위 변화 재방문 카드
+
+## 4. 빈 결과 · 느린 응답 · API 오류 화면 처리 (`src/lib/messages.ts`, `Ribbon.tsx`, `CampsiteLedger.tsx`)
+- **빈 결과 (`/?state=empty` 또는 검색 결과 0건)**: `"선택한 조건에 맞는 캠핑장이 없습니다. 필터를 '전체 32곳'으로 되돌리거나 원하는 좌표를 직접 입력해 보세요."` + `[필터 초기화]` 버튼
+- **느린 응답 (`/?state=slow`, 타임아웃)**: `"GenRank.com 실시간 응답이 지연되어 직전 주간 측정 스냅샷으로 먼저 열었습니다. 측정 주차와 원문 링크는 그대로 검증할 수 있습니다."`
+- **API 오류 (`/?state=error`)**: `"실시간 순위를 잠시 불러오지 못했습니다. 천문 계산과 위성 광공해 지도는 기기 안에서 정상 작동합니다."`
+- 구름 API 불가·위치 권한 거부·나침반 미지원·국내 격자 밖 좌표도 화면 중단 없이 안내 문구만 표시합니다.
+
+## 5. 디자인 시스템 · 6종 모바일 검증 (`docs/phone-check.md`)
+광목 면 텐트 원단 위의 인쇄 성도 팔레트(그라데이션·네온·이모지 배제, 하늘은 `effectiveMpsas` 단색 hex `#10161C→#6B6A5E`).
+
+```css
+/* src/styles/tokens.css */
+:root { --canvas: #d9cdb4; --paper: #ede5d4; --ink: #23282b; --seam: #a8977a; --brass: #b08a3e; --rope-red: #b5392b; }
+/* src/styles/responsive.css — 320~430px 적층 표 & 모션 배려 */
+@media (max-width: 699.98px) { .stack, .stack tbody, .stack tr, .stack th, .stack td { display: block; } .stack td.n::before { content: attr(data-label); } }
+@media (prefers-reduced-motion: no-preference) { .zip-nudge { animation: zip-nudge 1s ease-in-out 0.4s 1; } }
+```
+
+| 검증 경로 | 320px | 360px | 375px | 390px | 412px | 430px | 비고 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| `/` 및 상세 4종 | 0px | 0px | 0px | 0px | 0px | 0px | `375×812` 첫 화면에 지퍼·별 개수·조작부 완결 |
+
+| 모바일 첫 화면 (`375×812`) | 데스크톱 텐트·예약·대안 추천 (`1280×720`) |
+| :---: | :---: |
+| ![모바일 375px](docs/screenshots/mobile-375-initial.png) | ![데스크톱 1280px](docs/screenshots/desktop-1280-initial.png) |
+
+## 6. 51개 고유 페이지 · 메타데이터 · 과학 출처 (`docs/pages-report.md`)
+- **페이지별 `generateMetadata` + 동적 `/api/og` (`1200×630`)**:
+  - `/` (`WebApplication` + `Dataset` JSON-LD, `?site=&date=` 공유 OG)
+  - `src/app/campsites/[slug]/page.tsx` (**32곳** SSG/ISR — 캠핑장별 고유 제목·설명·`/api/og?type=campsite&slug=...`·`BreadcrumbList`)
+  - `src/app/regions/[slug]/page.tsx` (**10개 권역**), `src/app/questions/[slug]/page.tsx` (**7개 질문** — 모델별 언급 감사), `/method`, `/sitemap.xml` (51 URL), `/robots.txt`
+- **외부 데이터**: David Lorenz (2025) NASA/NOAA VIIRS DNB 천정 밤하늘 밝기 모델(750m 격자, 청색 LED 한계 `/method` 명시), Hipparcos/Yale 항성 7,906개 + IAU 별자리 32개, Jean Meeus · Krisciunas-Schaefer 천문식, Open-Meteo 7일 예보, `.github/workflows/week.yml` 주간 동기화.

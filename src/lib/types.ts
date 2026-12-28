@@ -1,3 +1,5 @@
+import type { ReservationInfo } from "@/lib/reservations";
+
 /** 텐트 창(클라이언트)에 넘기는 최소 캠핑장 정보 */
 export interface TentSite {
   slug: string;
@@ -12,6 +14,9 @@ export interface TentSite {
   rank: number | null;
   rankDelta: number | null;
   genrankUrl: string;
+  /** 이번 주 GenRank AI 답변 중 이 캠핑장이 나온 답변 수 */
+  answerMentions: number;
+  reservation: ReservationInfo;
 }
 
 export interface CustomPlace {

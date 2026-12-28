@@ -5,12 +5,14 @@ import Ribbon from "@/components/Ribbon";
 import TentJump from "@/components/TentJump";
 import TentWindow from "@/components/TentWindow";
 import { Breadcrumbs, GenRankLink, QuoteList } from "@/components/ui";
-import { distanceKm, getAppData, RAW_CAMPSITES, toTentSite } from "@/lib/data";
+import { getAppData, RAW_CAMPSITES, toTentSite } from "@/lib/data";
+import { distanceKm } from "@/lib/distance";
 import { josa, rankChange, signed, stars } from "@/lib/format";
 import { genrankCategoryUrl } from "@/lib/genrank-urls";
 import { LP_CREDIT, STAR_CAVEAT } from "@/lib/messages";
 import { pageMeta } from "@/lib/meta";
 import { formatDateKo, pickDarkest, skyFor } from "@/lib/nights";
+import { getReservationInfo } from "@/lib/reservations";
 import { getUpcomingDates } from "@/lib/sky";
 
 export const revalidate = 900;
@@ -46,6 +48,7 @@ export default async function CampsitePage({ params }: Props) {
   const darkest = pickDarkest(getUpcomingDates(today, 30).map((d) => skyFor(c, d)));
   const darkest2016 = skyFor(c, darkest.dateStr, 2016);
   const ownQuotes = quotes.filter((q) => q.campsiteSlug === slug);
+  const reservation = getReservationInfo(c);
   const region = regions.find((r) => r.slug === c.regionSlug)!;
   const sameRegion = region.campsites.filter((x) => x.slug !== slug);
   const others = sameRegion.length
@@ -75,11 +78,12 @@ export default async function CampsitePage({ params }: Props) {
 
       <TentWindow
         locked
-        sites={[toTentSite(c)]}
+        sites={campsites.map(toTentSite)}
         initialSite={slug}
         initialDate={saturday}
         today={today}
         weekStart={live.weekStart}
+        answers={{ total: live.snapshot.totals.responses, lightPollution: live.snapshot.totals.lightPollution }}
       />
 
       <section className="section" aria-labelledby="cal-h">
@@ -186,6 +190,10 @@ export default async function CampsitePage({ params }: Props) {
           <GenRankLink href={genrankCategoryUrl()} about="전체">
             캠핑장 순위 GenRank ↗
           </GenRankLink>
+          <a className="gr" href={reservation.url} target="_blank" rel="noopener noreferrer">
+            {reservation.label}
+            <span className="vh"> {c.name} (새 창)</span>
+          </a>
         </p>
       </section>
 
