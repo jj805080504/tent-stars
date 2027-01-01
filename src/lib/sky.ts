@@ -237,6 +237,10 @@ export function mpsasToFlatSkyHex(mpsas: number): string {
   return `#${r.toString(16).padStart(2, "0")}${g.toString(16).padStart(2, "0")}${b.toString(16).padStart(2, "0")}`;
 }
 
+/** 가까운 불빛에 암순응이 깨진 눈: 한계등급을 penalty 만큼 낮춘다 (최저 1.5등성) */
+const withGlare = (limitingMag: number, penalty = 0) =>
+  penalty > 0 ? Math.round(Math.max(1.5, limitingMag - penalty) * 100) / 100 : limitingMag;
+
 export function calculateNightSky(params: {
   lat: number;
   lon: number;
@@ -245,6 +249,7 @@ export function calculateNightSky(params: {
   mpsas2025: number;
   mpsas2016: number;
   year?: 2025 | 2016;
+  glarePenaltyMag?: number;
 }): SkyCalculation {
   const hourKst = params.hourKst ?? 22;
   const year = params.year ?? 2025;
@@ -261,11 +266,11 @@ export function calculateNightSky(params: {
   const { moonriseKst, moonsetKst } = computeMoonRiseSet(params.dateStr, params.lat, params.lon);
 
   const effectiveMpsas = combineMpsasWithMoon(baseMpsas, moonH.alt, mp.phaseFraction);
-  const limitingMag = mpsasToLimitingMag(effectiveMpsas);
+  const limitingMag = withGlare(mpsasToLimitingMag(effectiveMpsas), params.glarePenaltyMag);
 
   // Also compute 2016 comparison under same lunar conditions so 2016->2025 star loss is fair!
   const effective2016 = combineMpsasWithMoon(params.mpsas2016, moonH.alt, mp.phaseFraction);
-  const nelm2016 = mpsasToLimitingMag(effective2016);
+  const nelm2016 = withGlare(mpsasToLimitingMag(effective2016), params.glarePenaltyMag);
 
   let visibleNow = 0;
   let visible2016Only = 0;
@@ -328,6 +333,7 @@ export function projectSkyWindow(params: {
   mpsas2016: number;
   year: 2025 | 2016;
   maxStars?: number;
+  glarePenaltyMag?: number;
 }): {
   stars: ProjectedStar[];
   constellationLines: { id: string; name_ko: string; segments: { az1: number; alt1: number; az2: number; alt2: number }[]; labelAz: number; labelAlt: number }[];
@@ -338,7 +344,7 @@ export function projectSkyWindow(params: {
   const jd = julianDate(utc);
   const lst = localSiderealTimeDeg(jd, params.lon);
   const effective2016 = combineMpsasWithMoon(params.mpsas2016, calc.moon.altitudeDeg, calc.moon.phaseFraction);
-  const nelm2016 = mpsasToLimitingMag(effective2016);
+  const nelm2016 = withGlare(mpsasToLimitingMag(effective2016), params.glarePenaltyMag);
   const maxMag = Math.max(calc.limitingMag, params.year === 2025 ? nelm2016 : calc.limitingMag);
   const cap = params.maxStars ?? 1200;
 

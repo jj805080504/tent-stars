@@ -41,6 +41,8 @@ interface Saved {
 }
 
 const SAVE_KEY = "tent-stars:saved";
+/** 랜턴·폰 불빛에 암순응이 깨졌을 때 낮아지는 맨눈 한계등급(가정값) */
+const LANTERN_MAG = 1.2;
 /** 자북 → 진북 보정. 한국의 편각은 서편 약 8.5° */
 const DECLINATION = -8.5;
 const norm = (az: number) => ((az % 360) + 360) % 360;
@@ -57,6 +59,7 @@ export default function TentWindow(props: Props) {
   const [viewAz, setViewAz] = useState(180);
   const [lines, setLines] = useState(true);
   const [lost, setLost] = useState(true);
+  const [lantern, setLantern] = useState(false);
   const [cloudOn, setCloudOn] = useState(props.initialCloud ?? true);
   const [cloud, setCloud] = useState<CloudState>({ status: "loading" });
   const [coordOpen, setCoordOpen] = useState(Boolean(props.initialCustom));
@@ -89,26 +92,32 @@ export default function TentWindow(props: Props) {
   const date = dates[dateIdx];
   const open = openPct / 100;
 
-  const sky = useMemo(
+  // 순위·대안·캘린더·공유·PNG 는 늘 어둠에 적응한 눈(adapted) 기준이고, 텐트 창만 랜턴을 따른다
+  const [adapted, glared] = useMemo(
     () =>
-      projectSkyWindow({
-        lat: place.lat,
-        lon: place.lon,
-        dateStr: date,
-        year,
-        mpsas2025: place.lp2025.mpsas,
-        mpsas2016: place.lp2016.mpsas,
-        maxStars: 8000,
-      }),
+      [0, LANTERN_MAG].map((glarePenaltyMag) =>
+        projectSkyWindow({
+          lat: place.lat,
+          lon: place.lon,
+          dateStr: date,
+          year,
+          mpsas2025: place.lp2025.mpsas,
+          mpsas2016: place.lp2016.mpsas,
+          maxStars: 8000,
+          glarePenaltyMag,
+        }),
+      ),
     [place, date, year],
   );
+  const sky = lantern ? glared : adapted;
   const { calc } = sky;
   const { moon } = calc;
   const inside = useMemo(() => countInAperture(sky, viewAz, open), [sky, viewAz, open]);
 
   const night = cloud.status === "ready" ? cloud.days[date] : undefined;
   const cloudPct = cloudOn && night ? night.cloudPct : null;
-  const total = calc.visibleStarsAllSky;
+  const total = adapted.calc.visibleStarsAllSky;
+  const shown = calc.visibleStarsAllSky;
   const felt = cloudPct == null ? null : Math.round(total * (1 - cloudPct / 100));
   const starRank = useMemo(() => {
     if (custom) return null;
@@ -194,7 +203,7 @@ export default function TentWindow(props: Props) {
       const hole = new Path2D(aperturePath(open));
       ctx.save();
       ctx.clip(hole);
-      paintSky(ctx, sky, { viewAz, open, lines, lost: lost && year === 2025, cloudPct, fontFamily: font });
+      paintSky(ctx, sky, { viewAz, open, lines, lost: lost && year === 2025, cloudPct, lantern, fontFamily: font });
       ctx.restore();
     }
 
@@ -272,7 +281,7 @@ export default function TentWindow(props: Props) {
         paintMoon(ctx, x, 21, 4, moon.phaseFraction, INK);
       }
     }
-  }, [sky, viewAz, open, lines, lost, year, cloudPct, moon]);
+  }, [sky, viewAz, open, lines, lost, year, cloudPct, lantern, moon]);
 
   useEffect(() => {
     const id = requestAnimationFrame(draw);
@@ -306,6 +315,7 @@ export default function TentWindow(props: Props) {
         setCustom(null);
         setSiteSlug(d.site);
         setYear(2025);
+        setLantern(false);
       }
       const i = d.date ? dates.indexOf(d.date) : -1;
       if (i >= 0) setDateIdx(i);
@@ -335,7 +345,7 @@ export default function TentWindow(props: Props) {
   }, [query, locked]);
 
   /* ---------- 화면 낭독 ---------- */
-  const summary = `${place.name}, ${formatDateKo(date)} 22시, ${year}년 밤하늘 밝기. 텐트 창 안 약 ${num(inside.visible)}개, 온 하늘 약 ${num(total)}개. ${moon.isUp ? `달이 ${azName(moon.azimuthDeg)}쪽 고도 ${Math.round(moon.altitudeDeg)}도에 떠 있음` : "22시에 달 없음"}`;
+  const summary = `${place.name}, ${formatDateKo(date)} 22시, ${year}년 밤하늘 밝기. 텐트 창 안 약 ${num(inside.visible)}개, 온 하늘 약 ${num(shown)}개. ${lantern ? "옆 텐트 랜턴 켜짐. " : ""}${moon.isUp ? `달이 ${azName(moon.azimuthDeg)}쪽 고도 ${Math.round(moon.altitudeDeg)}도에 떠 있음` : "22시에 달 없음"}`;
   useEffect(() => {
     if (!touched.current) return;
     const id = setTimeout(() => setAnnounce(summary), 800);
@@ -454,7 +464,7 @@ export default function TentWindow(props: Props) {
       const { downloadPoster } = await import("@/lib/star-chart-poster");
       await downloadPoster(
         {
-          sky,
+          sky: adapted,
           placeName: place.name,
           year,
           viewAz,
@@ -601,11 +611,13 @@ export default function TentWindow(props: Props) {
           <p className="count">
             텐트 창 안 <strong>약 {num(inside.visible)}개</strong>
             <span className="count-all">
-              온 하늘 <b>약 {num(total)}개</b>
+              온 하늘 {lantern && `${num(total)} → `}
+              <b>약 {num(shown)}개</b>
             </span>
           </p>
           <p className="sub">
-            한계등급 {calc.limitingMag.toFixed(1)}등성 · {cloudLine}
+            한계등급 {calc.limitingMag.toFixed(1)}등성 ·{" "}
+            {lantern ? "랜턴·폰 불빛으로 암순응이 깨져 별이 크게 줄어듭니다" : cloudLine}
           </p>
         </div>
 
@@ -719,7 +731,8 @@ export default function TentWindow(props: Props) {
             {!custom && starRank != null && (
               <>
                 <b>
-                  GenRank AI 추천 {rankText(site.rank)} · 이 밤 별 {sites.length}곳 중 {starRank}위
+                  GenRank AI 추천 {rankText(site.rank)}
+                  {site.score != null && ` (${site.score.toFixed(1)}점)`} · 이 밤 별 {sites.length}곳 중 {starRank}위
                 </b>
                 <br />
               </>
@@ -788,6 +801,9 @@ export default function TentWindow(props: Props) {
           </button>
           <button type="button" className="btn" aria-pressed={lost && year === 2025} disabled={year === 2016} onClick={() => setLost(!lost)}>
             2016년 사라진 별
+          </button>
+          <button type="button" className="btn" aria-pressed={lantern} onClick={() => { touched.current = true; setLantern(!lantern); }}>
+            옆 텐트 랜턴
           </button>
         </div>
 

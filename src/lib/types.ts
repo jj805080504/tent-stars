@@ -12,6 +12,8 @@ export interface TentSite {
   lp2016: { mpsas: number };
   growthPct: number;
   rank: number | null;
+  /** GenRank 실시간 추천 점수 */
+  score: number | null;
   rankDelta: number | null;
   genrankUrl: string;
   /** 이번 주 GenRank AI 답변 중 이 캠핑장이 나온 답변 수 */

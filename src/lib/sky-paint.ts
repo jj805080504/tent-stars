@@ -8,6 +8,7 @@ export const PAPER = "#EDE5D4";
 export const SEAM = "#A8977A";
 export const BRASS = "#B08A3E";
 export const ROPE_RED = "#B5392B";
+const LANTERN = "#E0A030";
 
 export interface SkyPaintOptions {
   viewAz: number;
@@ -15,6 +16,7 @@ export interface SkyPaintOptions {
   lines: boolean;
   lost: boolean;
   cloudPct: number | null;
+  lantern?: boolean;
   fontFamily: string;
 }
 
@@ -89,7 +91,9 @@ export function paintSky(ctx: CanvasRenderingContext2D, sky: SkyWindow, o: SkyPa
   }
 
   ctx.fillStyle = INK;
-  ctx.fill(new Path2D(groundPath(o.viewAz)));
+  const ground = new Path2D(groundPath(o.viewAz));
+  ctx.fill(ground);
+  if (o.lantern) paintLantern(ctx, ground);
 
   if (o.lines) {
     ctx.font = `600 9.5px ${o.fontFamily}`;
@@ -112,6 +116,23 @@ export function paintSky(ctx: CanvasRenderingContext2D, sky: SkyWindow, o: SkyPa
       ctx.fillText(name, p.x, p.y);
     }
   }
+}
+
+/** 옆 텐트 랜턴: 불빛이 닿은 능선과 등 하나. 번짐 없이 단색으로만 */
+function paintLantern(ctx: CanvasRenderingContext2D, ground: Path2D) {
+  const x = TENT.cx + 48;
+  const y = TENT.baseY - 21;
+  ctx.strokeStyle = LANTERN;
+  ctx.lineWidth = 2;
+  ctx.stroke(ground);
+  ctx.fillStyle = LANTERN;
+  ctx.fillRect(x - 7, y - 4, 14, 2.5);
+  ctx.fillRect(x - 5, y, 10, 12);
+  ctx.fillRect(x - 7, y + 13.5, 14, 3);
+  ctx.lineWidth = 1.3;
+  ctx.beginPath();
+  ctx.arc(x, y - 4, 5, Math.PI, 0);
+  ctx.stroke();
 }
 
 export function paintMoon(ctx: CanvasRenderingContext2D, x: number, y: number, r: number, phase: number, dark: string) {

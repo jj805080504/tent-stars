@@ -45,10 +45,10 @@ const { campsites } = JSON.parse(readFileSync(new URL("data/campsites.json", SRC
 
 const TODAY = "2026-12-27";
 const site = (slug) => campsites.find((c) => c.slug === slug);
-const night = (slug, dateStr, year = 2025) => {
+const night = (slug, dateStr, year = 2025, glarePenaltyMag) => {
   const s = site(slug);
   return sky.calculateNightSky({
-    lat: s.lat, lon: s.lon, dateStr, year,
+    lat: s.lat, lon: s.lon, dateStr, year, glarePenaltyMag,
     mpsas2025: s.lp2025.mpsas, mpsas2016: s.lp2016.mpsas,
   });
 };
@@ -125,6 +125,20 @@ test("2016 → 2025 사라진 별", (t) => {
     assert.equal(then.lostSince2016, 0);
     assert.equal(now.visibleStarsAllSky + now.lostSince2016, then.visibleStarsAllSky);
   }
+});
+
+test("옆 텐트 랜턴: 한계등급이 1.2 낮아지고 별이 절반 아래로 준다", (t) => {
+  for (const date of ["2027-01-02", "2027-01-07"]) {
+    const dark = night("yeongok-solhyanggi", date);
+    const glare = night("yeongok-solhyanggi", date, 2025, 1.2);
+    t.diagnostic(`${date} 한계등급 ${dark.limitingMag} → ${glare.limitingMag} | 별 ${dark.visibleStarsAllSky} → ${glare.visibleStarsAllSky}개`);
+    assert.ok(Math.abs(dark.limitingMag - glare.limitingMag - 1.2) < 1e-9);
+    assert.ok(glare.visibleStarsAllSky > 0 && glare.visibleStarsAllSky < dark.visibleStarsAllSky * 0.5);
+    // 랜턴에 씻긴 별을 2016년 이후 사라진 별로 세지 않는다
+    assert.ok(glare.lostSince2016 <= dark.lostSince2016);
+    assert.deepEqual(night("yeongok-solhyanggi", date, 2025, 0), dark);
+  }
+  assert.equal(night("noeul-camping", "2027-01-22", 2025, 9).limitingMag, 1.5);
 });
 
 test("투영된 별 개수 = 계산된 별 개수", () => {

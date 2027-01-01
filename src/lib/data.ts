@@ -129,6 +129,7 @@ export function toTentSite(c: EnrichedCampsite): TentSite {
     lp2016: { mpsas: c.lp2016.mpsas },
     growthPct: c.artificialGrowthPct,
     rank: c.genrankRank,
+    score: c.genrankScore,
     rankDelta: c.rankDelta,
     genrankUrl: c.genrankUrl,
     answerMentions: c.answerMentions,
